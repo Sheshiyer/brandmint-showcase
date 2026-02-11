@@ -1,93 +1,76 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { Coolshape } from 'coolshapes-react'
 import { ScrollReveal } from './ScrollReveal'
 import { SectionHeader } from './SectionHeader'
+import { Terminal } from './Terminal'
+import { StatusBadge } from './StatusBadge'
+import { SCANLINE_STYLE } from '@/lib/ui'
 
 const INTEGRATIONS = [
   {
     id: 'claude-code',
     name: 'Claude Code',
-    status: 'primary',
-    description: 'Recommended primary interface with native skill registry support',
+    status: 'primary' as const,
+    description: 'Native skill registry support',
     features: ['44 Skills', 'Native API', 'Wave Execution'],
     color: '#CC785C',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8">
-        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
-      </svg>
-    ),
   },
   {
     id: 'openclaw',
     name: 'OpenClaw',
-    status: 'compatible',
-    description: 'Full skill registry support with advanced automation capabilities',
+    status: 'active' as const,
+    description: 'Skills API automation',
     features: ['Skills API', 'Automation', 'Extensible'],
     color: '#FF6B35',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8">
-        <path d="M12 2L4 7v10l8 5 8-5V7l-8-5zm0 2.5l6 3.75-6 3.75-6-3.75 6-3.75zM5 9.5l6 3.75v6.5L5 16v-6.5zm8 10.25v-6.5l6-3.75V16l-6 3.75z"/>
-      </svg>
-    ),
   },
   {
     id: 'agentzero',
     name: 'AgentZero',
-    status: 'compatible',
-    description: 'Wave execution plugin for complex multi-step brand workflows',
-    features: ['Plugin System', 'Wave Execution', 'Workflows'],
+    status: 'active' as const,
+    description: 'Wave execution plugin',
+    features: ['Plugin System', 'Workflows', 'Multi-step'],
     color: '#7C3AED',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8">
-        <path d="M12 2a2 2 0 00-2 2v2a6 6 0 000 0v2a2 2 0 002 2h2a2 2 0 002-2V4a2 2 0 00-2-2h-2zm0 4h2v2h-2V6zM6 8a2 2 0 00-2 2v2h2v-2h2V8H6zm12 0a2 2 0 00-2 2v2h2v-2h2V8h-2zM6 14a2 2 0 00-2 2v2h2v-2h2v-2H6zm12 0a2 2 0 00-2 2v2h2v-2h2v-2h-2z"/>
-      </svg>
-    ),
   },
   {
     id: 'claude-desktop',
     name: 'Claude Desktop',
-    status: 'compatible',
-    description: 'Full feature support via Model Context Protocol (MCP)',
-    features: ['MCP Support', 'Full Features', 'Desktop App'],
+    status: 'active' as const,
+    description: 'MCP full feature support',
+    features: ['MCP Support', 'Desktop', 'Full Features'],
     color: '#CC785C',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8">
-        <path d="M20 18c1.1 0 1.99-.9 1.99-2L22 5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2H0c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2h-4zM4 5h16v11H4V5z"/>
-      </svg>
-    ),
   },
   {
     id: 'github-copilot',
     name: 'GitHub Copilot',
-    status: 'compatible',
-    description: 'IDE integration with VS Code extension ready',
-    features: ['IDE Ready', 'VS Code', 'Inline Help'],
+    status: 'active' as const,
+    description: 'IDE integration ready',
+    features: ['IDE Ready', 'VS Code', 'Inline'],
     color: '#6E7681',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8">
-        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-      </svg>
-    ),
   },
   {
     id: 'cursor',
     name: 'Cursor',
-    status: 'compatible',
-    description: 'Native support with built-in prompts and workflows',
+    status: 'active' as const,
+    description: 'Native prompt support',
     features: ['Native', 'Built-in', 'Prompts'],
     color: '#000000',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8">
-        <path d="M3 3h18v18H3V3zm16 16V5H5v14h14zM7 7h4v4H7V7zm0 6h4v4H7v-4zm6-6h4v4h-4V7zm0 6h4v4h-4v-4z"/>
-      </svg>
-    ),
   },
+]
+
+const COMPATIBILITY_DATA = [
+  { assistant: 'Claude Code', status: 'primary', integration: 'Native', version: 'v4.0' },
+  { assistant: 'OpenClaw', status: 'active', integration: 'Skills API', version: 'v2.1' },
+  { assistant: 'AgentZero', status: 'active', integration: 'Plugin', version: 'v1.5' },
+  { assistant: 'Claude Desktop', status: 'active', integration: 'MCP', version: 'v3.5' },
+  { assistant: 'GitHub Copilot', status: 'active', integration: 'IDE', version: 'v1.0' },
+  { assistant: 'Cursor', status: 'active', integration: 'Native', version: 'v0.9' },
 ]
 
 export function Integrations() {
   return (
-    <section id="integrations" className="py-24 px-6 max-w-[1200px] mx-auto">
+    <section id="integrations" className="py-32 px-6 max-w-[1200px] mx-auto">
       <ScrollReveal>
         <SectionHeader 
           number="07" 
@@ -96,118 +79,180 @@ export function Integrations() {
         />
       </ScrollReveal>
 
-      {/* Works With Badges */}
-      <ScrollReveal delay={0.1}>
-        <div className="flex flex-wrap justify-center gap-3 mb-12">
-          {['OpenClaw', 'AgentZero', 'Claude Code'].map((name, i) => (
-            <motion.div
-              key={name}
-              className="px-5 py-2.5 border border-border-dim font-mono text-xs uppercase tracking-widest"
-              style={{ 
-                borderColor: INTEGRATIONS[i]?.color || '#00cc33',
-                color: INTEGRATIONS[i]?.color || '#00cc33',
-                background: `${INTEGRATIONS[i]?.color}10` || 'transparent'
-              }}
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              whileHover={{ scale: 1.05 }}
-            >
-              Works with {name}
-            </motion.div>
-          ))}
-        </div>
-      </ScrollReveal>
+      <ScrollReveal>
+        <div className="grid grid-cols-1 lg:grid-cols-[3fr_2fr] border border-border-dim">
+          {/* === LEFT: Integration Terminal === */}
+          <div className="lg:border-r border-border-dim p-8 lg:p-10 flex flex-col">
+            <div className="flex justify-between font-mono text-xs uppercase tracking-widest text-secondary mb-8">
+              <span>Integration Registry</span>
+              <span>6 Assistants</span>
+            </div>
 
-      {/* Integration Cards Grid */}
-      <ScrollReveal delay={0.2}>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {INTEGRATIONS.map((integration, i) => (
-            <motion.div
-              key={integration.id}
-              className="group relative border border-border-dim p-6 hover:border-accent/40 transition-all duration-300 bg-void"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1, duration: 0.4 }}
-              whileHover={{ y: -4 }}
-            >
-              {/* Status indicator */}
-              <div className="absolute top-4 right-4 flex items-center gap-2">
-                {integration.status === 'primary' ? (
-                  <span className="font-mono text-[10px] uppercase tracking-wider" style={{ color: integration.color }}>
-                    ⭐ Primary
-                  </span>
-                ) : (
-                  <span className="font-mono text-[10px] uppercase tracking-wider text-secondary">
-                    ✓ Compatible
-                  </span>
-                )}
-              </div>
-
-              {/* Icon */}
-              <div 
-                className="mb-4 transition-transform group-hover:scale-110 duration-300"
-                style={{ color: integration.color }}
-              >
-                {integration.icon}
-              </div>
-
-              {/* Name */}
-              <h3 className="text-lg font-light mb-2">{integration.name}</h3>
-
-              {/* Description */}
-              <p className="font-mono text-xs text-secondary leading-relaxed mb-4">
-                {integration.description}
-              </p>
-
-              {/* Features */}
-              <div className="flex flex-wrap gap-2">
-                {integration.features.map((feature) => (
-                  <span 
-                    key={feature}
-                    className="font-mono text-[10px] uppercase tracking-wider px-2 py-1 border"
-                    style={{ 
-                      borderColor: `${integration.color}30`,
-                      color: integration.color
-                    }}
+            <Terminal title="compatibility matrix">
+              <div className="font-mono text-xs">
+                <div className="grid grid-cols-4 gap-4 text-tertiary border-b border-border-dim pb-2 mb-2">
+                  <span>ASSISTANT</span>
+                  <span>STATUS</span>
+                  <span>TYPE</span>
+                  <span>VERSION</span>
+                </div>
+                {COMPATIBILITY_DATA.map((row, i) => (
+                  <motion.div
+                    key={row.assistant}
+                    className="grid grid-cols-4 gap-4 py-2 border-b border-border-dim/50 last:border-0"
+                    initial={{ opacity: 0, x: -10 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08 }}
                   >
-                    {feature}
-                  </span>
+                    <span className={row.status === 'primary' ? 'text-accent' : 'text-white'}>
+                      {row.status === 'primary' ? '⭐ ' : '> '}{row.assistant}
+                    </span>
+                    <span className={row.status === 'primary' ? 'text-accent' : 'text-secondary'}>
+                      {row.status}
+                    </span>
+                    <span className="text-secondary">{row.integration}</span>
+                    <span className="text-tertiary">{row.version}</span>
+                  </motion.div>
                 ))}
               </div>
+            </Terminal>
 
-              {/* Hover glow effect */}
-              <div 
-                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
-                style={{
-                  background: `radial-gradient(circle at 50% 0%, ${integration.color}08 0%, transparent 70%)`
-                }}
-              />
-            </motion.div>
-          ))}
+            {/* Integration Cards Grid */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-8">
+              {INTEGRATIONS.slice(0, 4).map((item, i) => (
+                <motion.div
+                  key={item.id}
+                  className="border border-border-dim p-4 font-mono hover:border-accent transition-all duration-300 cursor-default group"
+                  initial={{ opacity: 0, y: 10 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  whileHover={{ scale: 1.02 }}
+                >
+                  <div className="flex items-start gap-3">
+                    <span 
+                      className="w-2 h-2 rounded-full mt-1.5 shrink-0"
+                      style={{ 
+                        backgroundColor: item.color,
+                        boxShadow: `0 0 8px ${item.color}`
+                      }}
+                    />
+                    <div className="flex-1">
+                      <div className="flex items-center justify-between mb-1">
+                        <span className="text-sm text-white">{item.name}</span>
+                        {item.status === 'primary' && (
+                          <span className="text-[10px] text-accent uppercase">Primary</span>
+                        )}
+                      </div>
+                      <span className="text-xs text-secondary block">{item.description}</span>
+                      <div className="flex gap-1.5 mt-2">
+                        {item.features.slice(0, 2).map((f) => (
+                          <span key={f} className="text-[10px] text-tertiary uppercase tracking-wider">
+                            {f}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+
+          {/* === RIGHT: Status Panel === */}
+          <div className="panel-radial p-8 lg:p-10 flex flex-col">
+            {/* HUD Header */}
+            <div className="flex justify-between font-mono text-[10px] uppercase tracking-widest text-secondary mb-8">
+              <span>System Status</span>
+              <StatusBadge status="active" size="sm" />
+            </div>
+
+            {/* Visual Panel */}
+            <div className="xhair relative overflow-hidden bg-black flex-1 min-h-[200px] flex flex-col items-center justify-center mb-8">
+              <div className="absolute inset-0 pointer-events-none z-[5]" style={SCANLINE_STYLE} />
+              
+              <motion.div
+                className="coolshape-dither mb-4"
+                style={{ animation: 'hero-spin 15s linear infinite' }}
+                initial={{ opacity: 0, scale: 0.5 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6 }}
+              >
+                <Coolshape type="wheel" index={0} size={120} noise={false} />
+              </motion.div>
+              
+              <span 
+                className="font-mono text-xs tracking-[2px] text-accent"
+                style={{ animation: 'hero-pulse 2s infinite' }}
+              >
+                INTEGRATIONS ACTIVE
+              </span>
+            </div>
+
+            {/* Status List */}
+            <div className="space-y-3">
+              <span className="font-mono text-xs text-secondary uppercase tracking-widest block mb-3">
+                Connection Status
+              </span>
+              {INTEGRATIONS.slice(0, 4).map((integration, i) => (
+                <motion.div
+                  key={integration.id}
+                  className="flex items-center justify-between font-mono text-xs"
+                  initial={{ opacity: 0, x: 10 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: 0.3 + i * 0.1 }}
+                >
+                  <span className="text-secondary">{integration.name}</span>
+                  <div className="flex items-center gap-2">
+                    <span 
+                      className="w-1.5 h-1.5 rounded-full"
+                      style={{ 
+                        backgroundColor: integration.color,
+                        boxShadow: `0 0 6px ${integration.color}`
+                      }}
+                    />
+                    <span className="text-[10px] uppercase text-accent">OK</span>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+
+            {/* Protocol Info */}
+            <div className="mt-auto pt-6 border-t border-border-dim">
+              <div className="font-mono text-[10px] text-secondary space-y-1">
+                <div className="flex justify-between">
+                  <span>PROTOCOL</span>
+                  <span className="text-accent">MCP v1.0</span>
+                </div>
+                <div className="flex justify-between">
+                  <span>LATENCY</span>
+                  <span className="text-accent">&lt;50ms</span>
+                </div>
+                <div className="flex justify-between">
+                  <span>UPTIME</span>
+                  <span className="text-accent">99.9%</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </ScrollReveal>
 
-      {/* Compatibility Matrix Summary */}
-      <ScrollReveal delay={0.3}>
-        <div className="mt-12 border border-border-dim p-6">
-          <h4 className="font-mono text-xs uppercase tracking-widest text-secondary mb-4">
-            Compatibility Matrix
-          </h4>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 font-mono text-xs">
-            {INTEGRATIONS.map((integration) => (
-              <div key={integration.id} className="flex items-center gap-2">
-                <span 
-                  className="w-2 h-2 rounded-full"
-                  style={{ 
-                    backgroundColor: integration.color,
-                    boxShadow: `0 0 8px ${integration.color}50`
-                  }}
-                />
-                <span className="text-secondary">{integration.name}</span>
-              </div>
+      {/* Works With Banner */}
+      <ScrollReveal delay={0.2}>
+        <div className="mt-8 border border-border-dim p-6 flex items-center justify-between flex-wrap gap-4">
+          <span className="font-mono text-xs uppercase tracking-widest text-secondary">
+            Certified Compatible
+          </span>
+          <div className="flex gap-4 flex-wrap">
+            {['OpenClaw', 'AgentZero', 'Claude Code', 'Cursor'].map((name) => (
+              <span key={name} className="font-mono text-xs text-accent flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-accent" />
+                {name}
+              </span>
             ))}
           </div>
         </div>
