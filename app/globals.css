@@ -1,0 +1,307 @@
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&f[]=general-sans@400,500,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-void: #050505;
+  --color-panel: #0a0a0a;
+  --color-secondary: #666666;
+  --color-tertiary: #333333;
+  --color-accent: #00cc33;
+  --color-accent-dim: rgba(0, 204, 51, 0.15);
+  --color-border: rgba(255, 255, 255, 0.15);
+  --color-border-dim: rgba(255, 255, 255, 0.06);
+  --font-display: 'Clash Display', sans-serif;
+  --font-body: 'General Sans', sans-serif;
+  --font-mono: var(--font-jetbrains);
+  
+  /* Refined gradient colors - reduced saturation (~20-30%) */
+  --color-gradient-primary: #00cc33;
+  --color-gradient-secondary: #00e64d;
+  --color-gradient-tertiary: #2dd955;
+  --color-gradient-dark: #009926;
+}
+
+/* Reset */
+::selection {
+  background: var(--color-accent);
+  color: var(--color-void);
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-void);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-tertiary);
+}
+
+body {
+  background: transparent;
+  color: #ffffff;
+  cursor: crosshair;
+  overflow-x: hidden;
+}
+
+/* Scan-lines overlay */
+.scanlines {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.03) 2px,
+    rgba(0, 0, 0, 0.03) 4px
+  );
+  opacity: 0.5;
+}
+
+/* Crosshair corner utility with scroll reveal animation */
+.xhair {
+  position: relative;
+}
+.xhair::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  z-index: 2;
+  background: linear-gradient(var(--color-accent), var(--color-accent)) 0 0 /
+      14px 1px no-repeat,
+    linear-gradient(var(--color-accent), var(--color-accent)) 0 0 / 1px 14px
+      no-repeat,
+    linear-gradient(var(--color-accent), var(--color-accent)) 100% 0 / 14px 1px
+      no-repeat,
+    linear-gradient(var(--color-accent), var(--color-accent)) 100% 0 / 1px 14px
+      no-repeat,
+    linear-gradient(var(--color-accent), var(--color-accent)) 0 100% / 14px 1px
+      no-repeat,
+    linear-gradient(var(--color-accent), var(--color-accent)) 0 100% / 1px 14px
+      no-repeat,
+    linear-gradient(var(--color-accent), var(--color-accent)) 100% 100% / 14px
+      1px no-repeat,
+    linear-gradient(var(--color-accent), var(--color-accent)) 100% 100% / 1px
+      14px no-repeat;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+.xhair.animate::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+@keyframes xhair-draw {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Scroll reveal animation for xhair */
+@keyframes xhair-scroll-reveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Terminal syntax colors */
+.t-comment {
+  color: var(--color-tertiary);
+}
+.t-file {
+  color: var(--color-accent);
+}
+.t-cmd {
+  color: #ffffff;
+}
+.t-dim {
+  color: var(--color-tertiary);
+}
+.t-arrow {
+  color: var(--color-secondary);
+}
+.t-accent {
+  color: var(--color-accent);
+}
+.t-prompt {
+  color: var(--color-accent);
+}
+
+/* Hero animations */
+@keyframes hero-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes hero-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Coolshape monochrome dither */
+.coolshape-dither {
+  filter: grayscale(1) sepia(1) hue-rotate(80deg) saturate(4) brightness(0.5);
+}
+.coolshape-dither svg {
+  filter: url(#stipple);
+}
+
+/* Shape glow effect - refined with desaturated colors */
+@keyframes shape-glow {
+  0%, 100% { filter: drop-shadow(0 0 20px rgba(0, 204, 51, 0.1)); }
+  50% { filter: drop-shadow(0 0 40px rgba(0, 204, 51, 0.18)); }
+}
+
+.shape-glow {
+  animation: shape-glow 4s ease-in-out infinite;
+}
+
+.category-number {
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+/* Layered shadows for elevated cards */
+.shadow-elevated {
+  box-shadow: 0 4px 24px rgba(0, 204, 51, 0.05),
+              0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Card elevated - combines panel background with layered shadows for depth */
+.card-elevated {
+  background: var(--color-panel);
+  box-shadow: 0 8px 32px rgba(0, 204, 51, 0.06),
+              0 4px 12px rgba(0, 0, 0, 0.4),
+              0 1px 2px rgba(0, 0, 0, 0.5);
+  border-radius: 4px;
+}
+
+/* Elevation system with refined shadow layers */
+.card-elevated {
+  box-shadow: 0 4px 24px rgba(0, 204, 51, 0.05),
+              0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Progress bar - consistent data visualization */
+.progress-bar {
+  height: 3px;
+  background: var(--color-tertiary);
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--color-accent);
+  box-shadow: 0 0 8px var(--color-accent-dim);
+}
+
+/* Texture variation backgrounds */
+.panel-radial {
+  background: radial-gradient(ellipse at 30% 20%, #0a1a0a 0%, #050505 100%);
+}
+
+.panel-grid {
+  background-color: #050505;
+  background-image: 
+    linear-gradient(rgba(0, 204, 51, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 204, 51, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.panel-clean {
+  background: #080808;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* Card with elevated depth effect */
+.card-elevated {
+  background: #0a0a0a;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 
+    0 1px 2px rgba(0, 0, 0, 0.3),
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.card-elevated:hover {
+  box-shadow: 
+    0 2px 4px rgba(0, 0, 0, 0.4),
+    0 8px 16px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Ambient border glow for primary CTAs */
+.btn-glow {
+  position: relative;
+}
+
+.btn-glow::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(45deg, #00cc33, transparent, #00e64d);
+  opacity: 0;
+  z-index: -1;
+  animation: border-glow 3s ease-in-out infinite;
+}
+
+@keyframes border-glow {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 0.3; }
+}
+
+/* Primary button ambient glow animation */
+.btn-primary {
+  position: relative;
+}
+
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(45deg, rgba(0, 204, 51, 0.4), transparent, rgba(0, 230, 77, 0.4));
+  opacity: 0;
+  z-index: -1;
+  filter: blur(8px);
+  animation: btn-glow-pulse 3s ease-in-out infinite;
+}
+
+@keyframes btn-glow-pulse {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(1.02);
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
