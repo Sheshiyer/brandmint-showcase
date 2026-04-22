@@ -1,0 +1,169 @@
+{
+  "notebook_id": "1bf92ea3-1687-49a4-b338-9f3f12d41ed8",
+  "notebook_title": "Brandmint \u2014 Brand Intelligence",
+  "created_at": "2026-03-03T05:31:04.835609",
+  "sources": {
+    "brand-foundation.md": {
+      "source_id": "581386c1-d62a-42ef-bfe5-2ba2b1f9828e",
+      "source_type": "prose",
+      "score": 96.2,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:09.903672"
+    },
+    "brand-strategy.md": {
+      "source_id": "c751c1b8-471a-4c3c-a11b-3808654d4c5a",
+      "source_type": "prose",
+      "score": 94.4,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:14.668681"
+    },
+    "campaign-content.md": {
+      "source_id": "ce2c459f-d0df-49fc-baf6-49c43306da55",
+      "source_type": "prose",
+      "score": 96.3,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:19.778721"
+    },
+    "communications-social.md": {
+      "source_id": "2a670b41-4d6f-4f21-997d-cc99444aad3c",
+      "source_type": "prose",
+      "score": 96.3,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:23.888913"
+    },
+    "visual-asset-catalog.md": {
+      "source_id": "ecf8c4f1-4fd8-488d-9345-fcae16c1c841",
+      "source_type": "prose",
+      "score": 78.0,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:28.800337"
+    },
+    "brand-config-source.md": {
+      "source_id": "c2274e3a-a65e-466d-8fac-b678fb7f64c2",
+      "source_type": "config",
+      "score": 75.8,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:33.347155"
+    },
+    "APP-ICON-app_icon-flux2pro-v1.png": {
+      "source_id": "f19db7ff-f756-43b9-a04e-86221e705d48",
+      "source_type": "image",
+      "score": 54.3,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:38.475535"
+    },
+    "5A-heritage-engraving-recraft-v1.png": {
+      "source_id": "109a10a5-5dd7-4db5-a13a-3cbcb09c053a",
+      "source_type": "image",
+      "score": 48.2,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:44.283108"
+    },
+    "2B-brand-seal-flux2pro-v1.png": {
+      "source_id": "f66a3d13-943b-460e-8cbd-20c80dde08fb",
+      "source_type": "image",
+      "score": 47.7,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:49.636393"
+    },
+    "2C-logo-emboss-flux2pro-v1.png": {
+      "source_id": "8b7e2f78-7e99-4f2a-b6c2-62cc57c8cf82",
+      "source_type": "image",
+      "score": 47.6,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:31:56.952574"
+    },
+    "2A-brand-kit-bento-nanobananapro-v1.png": {
+      "source_id": "b9967bc3-4fde-4dc3-ba69-fa8877231328",
+      "source_type": "image",
+      "score": 47.0,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:32:23.618023"
+    },
+    "5B-campaign-grid-nanobananapro-v1.png": {
+      "source_id": "45d8bba6-bd52-4208-9b5d-0ca2180c8a58",
+      "source_type": "image",
+      "score": 47.0,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:32:47.459714"
+    },
+    "5C-art-panel-recraft-v1.png": {
+      "source_id": "4961a3e5-7dcf-400e-90a7-d53be5fec78a",
+      "source_type": "image",
+      "score": 47.0,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:33:17.322418"
+    },
+    "8A-seeker-poster-nanobananapro-v1.png": {
+      "source_id": "0d8cfce6-b964-42fd-8bee-0fb882952359",
+      "source_type": "image",
+      "score": 47.0,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:33:47.751890"
+    },
+    "OG-IMAGE-og_image-nanobananapro-v1.png": {
+      "source_id": "a7ba3393-bb6d-4a79-bf56-c8564f4d9f01",
+      "source_type": "image",
+      "score": 47.0,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:34:05.979859"
+    },
+    "PITCH-HERO-pitch_hero-nanobananapro-v1.png": {
+      "source_id": "b0d80ba4-76ac-46ce-b3f6-54608374cd5d",
+      "source_type": "image",
+      "score": 47.0,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:34:22.500273"
+    },
+    "TWITTER-HEADER-twitter_header-nanobananapro-v1.png": {
+      "source_id": "e1c11a01-4538-4d54-8136-11b9a9eb0303",
+      "source_type": "image",
+      "score": 47.0,
+      "status": "indexed",
+      "uploaded_at": "2026-03-03T05:34:38.104290"
+    }
+  },
+  "artifacts": {
+    "mind-map": {
+      "artifact_id": "80c0329c-5fe7-4925-8beb-d032380ce343",
+      "status": "completed",
+      "type": "mind-map",
+      "started_at": "2026-03-03T05:36:34.074265",
+      "downloaded": true,
+      "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/notebooklm/artifacts/brand-mind-map.json"
+    },
+    "brand-report": {
+      "artifact_id": "46c2d4d3-76d7-4258-9a7a-55877c2f7510",
+      "status": "completed",
+      "type": "report",
+      "started_at": "2026-03-03T05:36:41.978003",
+      "downloaded": true,
+      "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/notebooklm/artifacts/brand-report.md"
+    },
+    "brand-overview-deck": {
+      "artifact_id": "81f4f36b-ffe2-4d9a-b01b-4f22ff2d323f",
+      "status": "completed",
+      "type": "slide-deck",
+      "started_at": "2026-03-03T05:36:42.353898",
+      "downloaded": true,
+      "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/notebooklm/artifacts/brand-overview-deck.pdf"
+    },
+    "product-showcase-deck": {
+      "artifact_id": "e9f7a29c-3c58-452c-901a-64f6ae96942a",
+      "status": "completed",
+      "type": "slide-deck",
+      "started_at": "2026-03-03T05:36:42.375767",
+      "downloaded": true,
+      "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/notebooklm/artifacts/product-showcase-deck.pdf"
+    },
+    "audio-overview": {
+      "artifact_id": "c9210aee-3301-4827-ac2f-e592ae02d403",
+      "status": "completed",
+      "type": "audio",
+      "started_at": "2026-03-03T05:36:51.495685",
+      "downloaded": true,
+      "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/notebooklm/artifacts/brand-audio-overview.mp3"
+    }
+  },
+  "updated_at": "2026-03-03T05:46:10.666001"
+}

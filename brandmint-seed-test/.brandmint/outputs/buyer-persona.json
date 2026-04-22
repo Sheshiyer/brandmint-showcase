@@ -1,0 +1,72 @@
+{
+  "skill_id": "buyer-persona",
+  "brand_name": "Brandmint",
+  "primary_persona": {
+    "name": "The Technical Founder",
+    "age_range": "26-38",
+    "role": "Solo founder / CTO / Indie hacker building a SaaS or developer tool",
+    "income_range": "$80K-$200K (salary or bootstrapped revenue)",
+    "location": "Remote-first, US/EU tech hubs",
+    "education": "CS degree or self-taught developer, no formal design training",
+    "tech_stack_affinity": ["CLI tools", "YAML/JSON configs", "VS Code / Neovim", "dark mode everything", "Vercel", "Linear", "Raycast"],
+    "psychographics": {
+      "identity": "Builder. Ships fast. Values craft and precision. Thinks in systems, not surfaces.",
+      "frustrations": [
+        "Branding feels like a foreign language — knows it matters but lacks vocabulary",
+        "Agency quotes ($10K-$50K) are absurd for a pre-revenue product",
+        "Canva feels like a toy; Figma requires design skills they don't have",
+        "Spent 3 weekends picking fonts and colors, still not confident in the result",
+        "No tool speaks their language — wants config-as-code, not drag-and-drop"
+      ],
+      "motivations": [
+        "Ship a product that looks as good as Vercel/Stripe/Linear without hiring a designer",
+        "Spend $3 instead of $30K and get back to building the actual product",
+        "Have a complete brand package ready before ProductHunt launch",
+        "Programmatic control — brand tokens as CSS variables, Tailwind config, CI-friendly outputs"
+      ],
+      "decision_drivers": [
+        "Speed to result (minutes, not weeks)",
+        "Developer-native workflow (CLI, YAML, terminal)",
+        "Output quality comparable to agency work",
+        "Price point under $10 per run",
+        "Machine-readable outputs they can integrate into build pipeline"
+      ]
+    },
+    "buying_behavior": {
+      "discovery_channels": ["Hacker News", "Reddit r/SideProject", "Twitter/X dev community", "ProductHunt", "Indie Hackers"],
+      "purchase_triggers": [
+        "About to launch a product and realizes branding is a blocker",
+        "Got rejected from an accelerator partly due to unprofessional presentation",
+        "Competitor launched with polished branding; feels the gap acutely",
+        "Freelance client asked for 'brand guidelines' and they don't have any"
+      ],
+      "objections": [
+        "Will AI output look generic? (Counter: 44-skill pipeline with config-driven customization)",
+        "Is $3 too cheap to be good? (Counter: show output examples, agency comparison)",
+        "Can I edit the outputs? (Counter: design tokens, vector exports, source files)"
+      ],
+      "willingness_to_pay": "$2-$10 per pipeline run; $20-$50/mo for unlimited runs"
+    }
+  },
+  "secondary_persona": {
+    "name": "The Scrappy Agency Creative",
+    "role": "Freelance designer or 1-3 person agency doing brand work for SMBs",
+    "frustrations": [
+      "Spends 40+ hours per brand package manually — can only take 2-3 clients/month",
+      "Clients want agency-quality output at Fiverr prices",
+      "Repeats the same strategy frameworks for every client with minor variations"
+    ],
+    "use_case": "Uses Brandmint to generate first-draft brand packages, then customizes and marks up 5-10x",
+    "willingness_to_pay": "$50-$100/mo for unlimited client runs"
+  },
+  "anti_persona": {
+    "name": "The Enterprise Brand Manager",
+    "why_not": "Already has Frontify/Bynder, dedicated design team, $100K+ brand budget. Needs governance, approval workflows, and enterprise SSO — not speed or cost reduction."
+  },
+  "jobs_to_be_done": [
+    "When I'm about to launch a product, I want a complete brand identity in minutes so I can focus on building the product instead of designing logos",
+    "When I need brand assets for a pitch deck, I want professional-quality outputs so investors take me seriously",
+    "When I'm setting up a marketing site, I want design tokens and CSS variables so my brand is programmatically consistent",
+    "When I hire a contractor, I want brand guidelines they can follow so the output matches my vision"
+  ]
+}

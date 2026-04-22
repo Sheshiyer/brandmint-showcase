@@ -1,0 +1,20 @@
+{
+  "brand-sizzle": {
+    "status": "completed",
+    "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/videos/brand-sizzle-reel.mp4",
+    "size_mb": 10.29,
+    "generated_at": "2026-03-03T05:37:45.609854"
+  },
+  "product-showcase": {
+    "status": "completed",
+    "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/videos/product-showcase.mp4",
+    "size_mb": 6.33,
+    "generated_at": "2026-03-03T05:40:45.296134"
+  },
+  "audio-slides": {
+    "status": "skipped",
+    "reason": "No audio file available"
+  },
+  "updated_at": "2026-03-03T05:40:45.304952",
+  "elapsed_seconds": 585.8
+}

@@ -1,0 +1,36 @@
+{
+  "brand-ecosystem": {
+    "status": "completed",
+    "files": [
+      "brand-ecosystem-mindmap.html",
+      "brand-ecosystem-mindmap.svg"
+    ],
+    "generated_at": "2026-03-03T05:29:37.133764"
+  },
+  "customer-journey": {
+    "status": "completed",
+    "files": [
+      "customer-journey.svg"
+    ],
+    "size_kb": 20.9,
+    "generated_at": "2026-03-03T05:29:40.139293"
+  },
+  "brand-architecture": {
+    "status": "completed",
+    "files": [
+      "brand-architecture.svg"
+    ],
+    "size_kb": 14.3,
+    "generated_at": "2026-03-03T05:29:42.463750"
+  },
+  "competitive-positioning": {
+    "status": "completed",
+    "files": [
+      "competitive-positioning.svg"
+    ],
+    "size_kb": 4.0,
+    "generated_at": "2026-03-03T05:29:44.086070"
+  },
+  "updated_at": "2026-03-03T05:29:44.087869",
+  "elapsed_seconds": 11.5
+}

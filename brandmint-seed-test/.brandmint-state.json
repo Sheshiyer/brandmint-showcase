@@ -1,0 +1,116 @@
+{
+  "brand": "Brandmint",
+  "scenario": null,
+  "started_at": "2026-03-03T05:00:04.942724",
+  "updated_at": "2026-03-03T05:24:01.998516",
+  "waves": {
+    "1": {
+      "status": "completed",
+      "text_skills": {
+        "niche-validator": {
+          "status": "completed",
+          "duration_seconds": 170.3
+        },
+        "buyer-persona": {
+          "status": "completed",
+          "duration_seconds": 166.3
+        },
+        "competitor-analysis": {
+          "status": "completed",
+          "duration_seconds": 58.1
+        }
+      },
+      "visual_assets": {},
+      "estimated_cost": 1800.0
+    },
+    "2": {
+      "status": "completed",
+      "text_skills": {
+        "product-positioning-summary": {
+          "status": "completed",
+          "duration_seconds": 70.2
+        },
+        "mds-messaging-direction-summary": {
+          "status": "completed",
+          "duration_seconds": 56.2
+        },
+        "voice-and-tone": {
+          "status": "completed",
+          "duration_seconds": 40.1
+        }
+      },
+      "visual_assets": {},
+      "estimated_cost": 1800.0
+    },
+    "3": {
+      "status": "completed",
+      "text_skills": {
+        "visual-identity-core": {
+          "status": "completed",
+          "duration_seconds": 62.1
+        }
+      },
+      "visual_assets": {
+        "2A": {
+          "status": "completed",
+          "duration_seconds": 123.3,
+          "cost_usd": 0.08
+        },
+        "2B": {
+          "status": "completed",
+          "duration_seconds": 121.9,
+          "cost_usd": 0.08
+        },
+        "2C": {
+          "status": "completed",
+          "duration_seconds": 121.9,
+          "cost_usd": 0.08
+        },
+        "APP-ICON": {
+          "status": "completed",
+          "duration_seconds": 121.9,
+          "cost_usd": 0.08
+        }
+      },
+      "estimated_cost": 600.46
+    },
+    "4": {
+      "status": "completed",
+      "text_skills": {},
+      "visual_assets": {},
+      "estimated_cost": 0.0
+    },
+    "5": {
+      "status": "completed",
+      "text_skills": {},
+      "visual_assets": {
+        "5A": {
+          "status": "completed",
+          "duration_seconds": 154.2,
+          "cost_usd": 0.08
+        },
+        "8A": {
+          "status": "completed",
+          "duration_seconds": 238.2,
+          "cost_usd": 0.08
+        },
+        "OG-IMAGE": {
+          "status": "completed",
+          "duration_seconds": 193.4,
+          "cost_usd": 0.08
+        },
+        "5C": {
+          "status": "completed",
+          "duration_seconds": 154.2,
+          "cost_usd": 0.08
+        },
+        "TWITTER-HEADER": {
+          "status": "completed",
+          "duration_seconds": 193.4,
+          "cost_usd": 0.08
+        }
+      },
+      "estimated_cost": 0.64
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "brand": "Brandmint",
+  "depth_level": "focused",
+  "budget_tier": "bootstrapped",
+  "launch_channel": "dtc",
+  "mode": "domain-aware",
+  "domain_tags": [
+    "saas",
+    "web",
+    "brand-system",
+    "premium"
+  ],
+  "total_assets": 11,
+  "total_api_calls": 23,
+  "estimated_cost_usd": 1.5,
+  "assets": [
+    {
+      "id": "2A",
+      "name": "Brand Kit Bento Grid",
+      "model": "nano-banana-pro",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.16
+    },
+    {
+      "id": "2B",
+      "name": "Brand Seal",
+      "model": "flux-2-pro",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.1
+    },
+    {
+      "id": "2C",
+      "name": "Logo Emboss",
+      "model": "flux-2-pro",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.1
+    },
+    {
+      "id": "APP-ICON",
+      "name": "App Icon",
+      "model": "flux-2-pro",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.1
+    },
+    {
+      "id": "OG-IMAGE",
+      "name": "Open Graph Image",
+      "model": "nano-banana-pro",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.16
+    },
+    {
+      "id": "TWITTER-HEADER",
+      "name": "Twitter/X Header Banner",
+      "model": "nano-banana-pro",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.16
+    },
+    {
+      "id": "5A",
+      "name": "Heritage Engraving",
+      "model": "recraft-v3",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.08
+    },
+    {
+      "id": "5C",
+      "name": "Art Panel",
+      "model": "recraft-v3",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.08
+    },
+    {
+      "id": "EMAIL-HERO",
+      "name": "Email Header Hero",
+      "model": "nano-banana-pro",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.16
+    },
+    {
+      "id": "8A",
+      "name": "Seeker Poster",
+      "model": "nano-banana-pro",
+      "seeds": 3,
+      "calls": 3,
+      "est_cost": 0.24
+    },
+    {
+      "id": "PITCH-HERO",
+      "name": "Pitch Deck Hero Slide",
+      "model": "nano-banana-pro",
+      "seeds": 2,
+      "calls": 2,
+      "est_cost": 0.16
+    }
+  ]
+}

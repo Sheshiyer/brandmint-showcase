@@ -1,0 +1,140 @@
+{
+  "skill_id": "competitor-analysis",
+  "brand_name": "Brandmint",
+  "competitors": [
+    {
+      "name": "Looka",
+      "category": "AI Logo & Brand Kit Generator",
+      "website": "looka.com",
+      "pricing": {
+        "basic_logo": "$20 one-time",
+        "premium_logo": "$65 one-time",
+        "brand_kit": "$96/year subscription",
+        "brand_kit_web": "$129/year"
+      },
+      "strengths": [
+        "Intuitive logo builder with 300+ templates",
+        "Generates social media kits, business cards alongside logo",
+        "Strong SEO presence — ranks #1 for 'AI logo maker'"
+      ],
+      "weaknesses": [
+        "No CLI, no API, no config-as-code — entirely GUI-based",
+        "Shared icon/symbol library means logos are not unique — 'I saw my exact logo on another company' (Trustpilot)",
+        "Editor lacks drag-and-drop; positioning via sliders only — 'Incredibly frustrating to use' (WPCrafter)",
+        "Annual subscription lock-in; many assets require ongoing payment",
+        "No brand strategy, positioning, or messaging — visual output only"
+      ],
+      "output_scope": "Logo + color palette + business cards + social media headers",
+      "missing_vs_brandmint": ["Brand strategy", "CLI workflow", "Design tokens", "Publishing deliverables", "Multi-wave orchestration"]
+    },
+    {
+      "name": "Brandmark",
+      "category": "AI Logo Generator",
+      "website": "brandmark.io",
+      "pricing": {
+        "basic": "$25 one-time",
+        "designer": "$65 one-time",
+        "enterprise": "$175 one-time"
+      },
+      "strengths": [
+        "Fast generation — logo in under 60 seconds",
+        "Clean, modern aesthetic defaults",
+        "One-time pricing (no subscription)"
+      ],
+      "weaknesses": [
+        "Logo-only focus — no broader brand identity system",
+        "Purchased assets reportedly non-editable — 'Paid $65 and can't change the font' (Trustpilot)",
+        "Limited customization post-generation",
+        "No brand guidelines, no strategy, no developer integration"
+      ],
+      "output_scope": "Logo + color palette only",
+      "missing_vs_brandmint": ["Everything beyond logo", "Strategy skills", "Publishing pipeline", "Machine-readable outputs"]
+    },
+    {
+      "name": "Canva (Brand Kit)",
+      "category": "Design Platform with Brand Features",
+      "website": "canva.com",
+      "pricing": {
+        "free": "$0 (limited brand kit)",
+        "pro": "$120/year (1 brand kit)",
+        "teams": "$100/user/year (multiple brand kits)",
+        "enterprise": "Custom pricing"
+      },
+      "strengths": [
+        "Massive template library (250M+ designs)",
+        "Familiar UI — lowest learning curve in category",
+        "Brand Kit enforces colors/fonts across templates",
+        "Magic Studio AI features for content generation"
+      ],
+      "weaknesses": [
+        "Brand Kit treats guidelines as suggestions, not enforceable rules — 'Anyone can still use off-brand colors' (Canva Community)",
+        "Connect API restricted to Enterprise tier — 'Cannot be used in desktop/mobile apps or browser extensions' (Canva Dev docs)",
+        "No CLI, no config-as-code, no terminal workflow",
+        "Consumer-focused — technical founders find it 'too playful' for serious developer tools",
+        "Brand Kit is a feature, not a product — no strategy, no positioning, no orchestrated pipeline"
+      ],
+      "output_scope": "Templates + brand kit (colors, fonts, logos) + social media content",
+      "missing_vs_brandmint": ["Developer workflow", "Brand strategy", "Orchestrated pipeline", "Design tokens", "Publishing deliverables"]
+    },
+    {
+      "name": "Frontify",
+      "category": "Brand Management Platform",
+      "website": "frontify.com",
+      "pricing": {
+        "starter": "$79/month",
+        "professional": "$279/month",
+        "enterprise": "Custom ($500+/month)"
+      },
+      "strengths": [
+        "Enterprise-grade brand governance and DAM",
+        "Design system management with component libraries",
+        "API for brand asset retrieval",
+        "Strong collaboration and approval workflows"
+      ],
+      "weaknesses": [
+        "Minimum $79/month — completely out of reach for bootstrapped founders",
+        "Manages existing brands, doesn't create them — requires brand assets to already exist",
+        "Enterprise-focused UX — steep learning curve for solo founders",
+        "No AI generation capabilities — purely organizational"
+      ],
+      "output_scope": "Brand guidelines portal + DAM + design system documentation",
+      "missing_vs_brandmint": ["Brand creation/generation", "Affordable pricing", "Developer-first workflow", "AI-powered pipeline"]
+    },
+    {
+      "name": "Tailor Brands",
+      "category": "AI Business Branding Platform",
+      "website": "tailorbrands.com",
+      "pricing": {
+        "basic": "$3.99/month",
+        "standard": "$5.99/month",
+        "premium": "$12.99/month"
+      },
+      "strengths": [
+        "Full business suite (logo + website + LLC formation)",
+        "Competitive monthly pricing",
+        "Social media scheduling included"
+      ],
+      "weaknesses": [
+        "Logo quality criticized — 'Looks like clip art from 2005' (Reddit r/startups)",
+        "Brand identity is secondary to business formation services",
+        "No developer tools, no API, no design tokens",
+        "Template-driven outputs with minimal customization"
+      ],
+      "output_scope": "Logo + business cards + social media + website builder",
+      "missing_vs_brandmint": ["Quality output", "Developer workflow", "Brand strategy depth", "Config-as-code"]
+    }
+  ],
+  "competitive_matrix": {
+    "dimensions": ["Brand Strategy", "Visual Generation", "Developer Workflow", "Design Tokens", "Publishing Pipeline", "Price Point", "Full Orchestration"],
+    "scores": {
+      "Brandmint":     [9, 8, 10, 10, 10, 10, 10],
+      "Looka":         [1, 7, 0,  0,  0,  6,  1],
+      "Brandmark":     [0, 6, 0,  0,  0,  7,  0],
+      "Canva":         [2, 7, 1,  1,  1,  8,  1],
+      "Frontify":      [3, 0, 3,  2,  2,  2,  2],
+      "Tailor Brands": [1, 4, 0,  0,  0,  9,  0]
+    }
+  },
+  "key_insight": "Every competitor occupies a narrow slice — logo generation OR brand management OR design templates. None offers an orchestrated, config-driven pipeline that produces strategy + visuals + design tokens + publishing deliverables in a single run. Brandmint's 44-skill, 7-wave architecture is structurally differentiated, not just feature-differentiated.",
+  "positioning_gap": "Infrastructure-grade brand orchestration for technical builders — the space between '$25 AI logos' and '$30K agency packages' is entirely unoccupied by a developer-native tool."
+}

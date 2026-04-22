@@ -1,0 +1,22 @@
+{
+  "brand-overview": {
+    "status": "completed",
+    "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/decks/brand-overview-deck.pdf",
+    "size_kb": 121.9,
+    "generated_at": "2026-03-03T05:30:10.572261"
+  },
+  "product-showcase": {
+    "status": "completed",
+    "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/decks/product-showcase-deck.pdf",
+    "size_kb": 73.8,
+    "generated_at": "2026-03-03T05:30:16.105103"
+  },
+  "strategy-insights": {
+    "status": "completed",
+    "path": "/Volumes/madara/2026/twc-vault/01-Projects/brandmint-seed-test/deliverables/decks/strategy-insights-deck.pdf",
+    "size_kb": 143.1,
+    "generated_at": "2026-03-03T05:30:22.022355"
+  },
+  "updated_at": "2026-03-03T05:30:22.026187",
+  "elapsed_seconds": 22.1
+}

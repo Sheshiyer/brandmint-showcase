@@ -1,0 +1,165 @@
+{
+  "name": "Brandmint",
+  "children": [
+    {
+      "name": "Core Identity",
+      "children": [
+        {
+          "name": "Tagline: Brand Identity Orchestration System"
+        },
+        {
+          "name": "Archetype: The Architect"
+        },
+        {
+          "name": "Domain: AI-Powered Developer Tools"
+        },
+        {
+          "name": "Metaphor: Mission Control Terminal"
+        }
+      ]
+    },
+    {
+      "name": "Visual System",
+      "children": [
+        {
+          "name": "Color Palette",
+          "children": [
+            {
+              "name": "Void Black (#050505) - Backgrounds"
+            },
+            {
+              "name": "Panel Black (#0A0A0A) - UI Elements"
+            },
+            {
+              "name": "Mint Green (#00CC33) - Accents"
+            },
+            {
+              "name": "Steel Gray (#666666) - Typography"
+            },
+            {
+              "name": "Bright Mint (#00E64D) - Signal States"
+            }
+          ]
+        },
+        {
+          "name": "Typography",
+          "children": [
+            {
+              "name": "Headers: Clash Display (All Caps)"
+            },
+            {
+              "name": "Body: General Sans"
+            },
+            {
+              "name": "Data: JetBrains Mono"
+            }
+          ]
+        },
+        {
+          "name": "Imagery & Style",
+          "children": [
+            {
+              "name": "Retro-Futuristic Terminal Aesthetic"
+            },
+            {
+              "name": "Matrix Green on Void Black"
+            },
+            {
+              "name": "Scanline and Dithered Textures"
+            },
+            {
+              "name": "Circuit-Trace Filigree"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Product Features",
+      "children": [
+        {
+          "name": "44 Orchestrated AI Skills"
+        },
+        {
+          "name": "7-Wave Dependency Pipeline"
+        },
+        {
+          "name": "YAML Config-as-Code Input"
+        },
+        {
+          "name": "CLI-Driven Execution"
+        },
+        {
+          "name": "Deliverables",
+          "children": [
+            {
+              "name": "Machine-Readable Design Tokens"
+            },
+            {
+              "name": "Visual Assets (Bento, Seal, Logos)"
+            },
+            {
+              "name": "Publishing (Decks, Podcasts, Wikis)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Target Audience",
+      "children": [
+        {
+          "name": "Primary: The Technical Founder",
+          "children": [
+            {
+              "name": "Indie Hackers & CTOs"
+            },
+            {
+              "name": "Values Systems Over Surfaces"
+            },
+            {
+              "name": "Dark Mode Everything Affinity"
+            }
+          ]
+        },
+        {
+          "name": "Secondary: Scrappy Agency Creatives"
+        }
+      ]
+    },
+    {
+      "name": "Value Proposition",
+      "children": [
+        {
+          "name": "100x Cost Reduction ($3 vs $30k)"
+        },
+        {
+          "name": "100x Speed Increase (Minutes vs Months)"
+        },
+        {
+          "name": "Agency-Quality Output"
+        },
+        {
+          "name": "Infrastructure-Grade Consistency"
+        }
+      ]
+    },
+    {
+      "name": "Voice & Tone",
+      "children": [
+        {
+          "name": "Senior Engineer with Taste"
+        },
+        {
+          "name": "Technically Precise"
+        },
+        {
+          "name": "Quietly Confident"
+        },
+        {
+          "name": "No Marketing Fluff"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "last_updated": "2026-03-02",
+  "entries": [
+    {
+      "id": "2020418519863595301",
+      "url": "https://x.com/craftian_keskin/status/2020418519863595301",
+      "author": "@craftian_keskin",
+      "text": "Home Fragrance Advertisement\n\nPrompt: \n{\n  \"Objective\": \"Create a refined 2\u00d72 grid advertisement for the luxury home fragrance 'AER\u00c9ON', emphasizing mood, atmosphere, and sensory elegance through minimal, editorial-style visuals.\",\n  \"Canvas\": {\n    \"Aspect_Ratio\": \"1:1\",\n    \"Grid_Structure\": \"2\u00d72 equal panels\",\n    \"Orientation\": \"Square\",\n    \"Use_Case\": [\n      \"Luxury brand social media\",\n      \"Home & lifestyle campaigns\",\n      \"E-commerce product storytelling\",\n      \"Editorial-style digital ads\"\n    ]\n  },\n  \"Panels\": [\n    {\n      \"Panel_Number\": 1,\n      \"Title\": \"Hero Fragrance Object\",\n      \"Description\": \"Studio hero shot of the AER\u00c9ON fragrance bottle centered on a stone or wood surface.\",\n      \"Visual_Details\": {\n        \"Lighting\": \"Soft diffused light with gentle shadows\",\n        \"Background\": \"Neutral warm tones linen\",\n        \"Focus\": \"Bottle shape, glass quality, minimalist label\",\n        \"Mood\": [\"Elegance\", \"Calm\", \"Premium\"]\n      }\n    },\n    {\n      \"Panel_Number\": 2,\n      \"Title\": \"Atmospheric Interior\",\n      \"Description\": \"Lifestyle interior scene with the fragrance placed on a shelf or table.\",\n      \"Visual_Details\": {\n        \"Setting\": \"Modern, serene living space\",\n        \"Lighting\": \"Natural window light\",\n        \"Mood\": [\"Comfort\", \"Warmth\", \"Refined living\"]\n      }\n    },\n    {\n      \"Panel_Number\": 3,\n      \"Title\": \"Scent Ritual Detail\",\n      \"Description\": \"Close-up of hands interacting with the fragrance (spraying or opening).\",\n      \"Visual_Details\": {\n        \"Focus\": \"Human interaction and ritual\",\n        \"Depth_of_Field\": \"Shallow and intimate\",\n        \"Mood\": [\"Sensory\", \"Personal\", \"Mindful\"]\n      }\n    },\n    {\n      \"Panel_Number\": 4,\n      \"Title\": \"Material & Mood\",\n      \"Description\": \"Macro or still-life composition featuring fragrance alongside natural elements.\",\n      \"Visual_Details\": {\n        \"Elements\": [\"Stone\", \"Linen\", \"Wood\", \"Ceramic\"],\n        \"Lighting\": \"Soft highlights, low contrast\",\n        \"Mood\": [\"Natural\", \"Timeless\", \"Atmospheric\"]\n      }\n    }\n  ],\n  \"Branding\": {\n    \"Product_Name\": \"AER\u00c9ON\",\n    \"Brand_Personality\": \"Quiet luxury, modern, sensory-focused\",\n    \"Color_Palette\": [\"Warm Beige\", \"Soft Taupe\", \"Smoked Glass\"],\n    \"Logo_Presentation\": \"Minimal, understated, centered or embossed\"\n  },\n  \"Visual_Style\": {\n    \"Style_Keywords\": [\n      \"Luxury home lifestyle advertising\",\n      \"Editorial still-life photography\",\n      \"Minimalist composition\",\n      \"High realism\",\n      \"Soft natural tones\"\n    ]\n  },\n  \"Camera_And_Lighting\": {\n    \"Photography_Type\": \"Editorial and commercial hybrid photography\",\n    \"Shot_Types\": [\n      \"Hero product shot\",\n      \"Interior lifestyle shot\",\n      \"Macro detail\",\n      \"Still-life composition\"\n    ],\n    \"Lighting_Style\": \"Natural window light with soft diffusion\",\n    \"Exposure\": \"Low contrast, warm, balanced\",\n    \"Shadows\": \"Soft and organic\"\n  },\n  \"Mood_Keywords\": [\n    \"Calm\",\n    \"Refined\",\n    \"Atmospheric\",\n    \"Elegant\",\n    \"Warm\",\n    \"Sensory\"\n  ],\n  \"Negative_Prompt\": [\n    \"Harsh lighting\",\n    \"Cluttered interiors\",\n    \"Cheap glass appearance\",\n    \"Bold or loud colors\",\n    \"Unreadable labels\",\n    \"CGI or artificial look\",\n    \"Over-styling\",\n    \"Watermarks\",\n    \"Text overlays\"\n  ]\n}",
+      "tags": [
+        "brand-design"
+      ],
+      "likes": 375,
+      "retweets": 35,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2025161888456474851",
+      "url": "https://x.com/hasantoxr/status/2025161888456474851",
+      "author": "@hasantoxr",
+      "text": "\ud83d\udea8 Alibaba just quietly dropped a vector database that destroys Pinecone, Chroma, and Weaviate.\n\nIt's called Zvec and it runs directly inside your application no server, no config, no infrastructure costs.\n\nNo Docker. No cloud bills. No DevOps nightmare.\n\nBuilt on Proxima, Alibaba's battle-tested vector search engine powering their own production systems at scale.\n\nThe numbers don't lie:\n\u2192 Searches billions of vectors in milliseconds\n\u2192 pip install zvec and you're searching in under 60 seconds\n\u2192 Dense + sparse vectors + hybrid search in a single call\n\nAnd it runs everywhere:\n\u2192 Notebooks\n\u2192 Servers\n\u2192 Edge devices\n\u2192 CLI tools\n\n100% Opensource. Apache 2.0 license.\n\nThis is the vector DB the RAG community has been waiting for production-grade performance without the production-grade headache.\n\nLink in the first comment \ud83d\udc47",
+      "tags": [],
+      "likes": 4147,
+      "retweets": 521,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2024557008829940094",
+      "url": "https://x.com/craftian_keskin/status/2024557008829940094",
+      "author": "@craftian_keskin",
+      "text": "Retro Anime Style \n\nMidjourney --sref 523688642 https://t.co/Qa2WuPwGvX",
+      "tags": [
+        "midjourney"
+      ],
+      "likes": 29,
+      "retweets": 3,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2024104039827578910",
+      "url": "https://x.com/j_smeaton99/status/2024104039827578910",
+      "author": "@j_smeaton99",
+      "text": "Google Nano Banana Pro on Gemini and GPT Image 1.5\n\nPrompt;\n\n{\n  \"master_prompt\": {\n    \"product\": {\n      \"type\": \"luxury perfume bottle\",\n      \"brand_name\": \"NOIR \u00c9LIXIR\",\n      \"fragrance_line\": \"Midnight Reserve\",\n      \"container_shape\": \"faceted geometric crystal bottle with sharp elegant edges\",\n      \"material\": \"high-clarity glass with deep smoked black gradient tint\",\n      \"finish\": \"polished reflective surfaces with subtle matte facets\",\n      \"cap_design\": \"magnetic cap in brushed gold metal with engraved emblem\",\n      \"label_style\": \"minimal serif typography etched directly into glass with gold inlay\",\n      \"liquid_color\": \"dark amber with subtle golden undertones\"\n    },\n    \"composition\": {\n      \"scene_type\": \"ultra-cinematic luxury fragrance advertising photography\",\n      \"orientation\": \"vertical\",\n      \"aspect_ratio\": \"4:5\",\n      \"camera_angle\": \"dramatic diagonal hero angle\",\n      \"subject_position\": \"floating mid-air with slight forward tilt\",\n      \"motion\": \"atomized perfume mist trails and fluid fragrance ribbons suspended in motion\"\n    },\n    \"environment\": {\n      \"background\": \"deep black velvet gradient fading into shadow\",\n      \"atmosphere\": \"volumetric mist with delicate fragrance vapor swirling around the bottle\",\n      \"floating_elements\": [\n        \"atomized perfume droplets suspended mid-air\",\n        \"shattered crystal glass fragments catching highlights\",\n        \"dark orchid petals drifting slowly\",\n        \"glossy black citrus peel curls\",\n        \"fine gold dust particles sparkling in light\"\n      ],\n      \"surface_effects\": \"micro condensation beads and polished reflections enhancing realism\"\n    },\n    \"lighting\": {\n      \"style\": \"dramatic low-key studio lighting\",\n      \"key_light\": \"soft directional light sculpting the glass facets\",\n      \"rim_lights\": \"strong rim lights outlining silhouette and edges\",\n      \"accent_lights\": \"gold-toned specular highlights on cap and engraved details\",\n      \"shadow_depth\": \"deep cinematic shadows for luxury mood\",\n      \"contrast\": \"high contrast with controlled reflections and luminous highlights\"\n    },\n    \"color_palette\": {\n      \"primary_colors\": [\"obsidian black\", \"smoked charcoal\", \"deep amber\"],\n      \"accent_colors\": [\"metallic gold\", \"warm champagne glow\"]\n    },\n    \"camera_settings\": {\n      \"lens\": \"macro cinema prime lens\",\n      \"depth_of_field\": \"shallow depth isolating product from background\",\n      \"focus_point\": \"engraved logo and glass surface textures\",\n      \"bokeh\": \"smooth cinematic bokeh from reflective particles\",\n      \"detail_capture\": \"extreme micro-detail clarity\"\n    },\n    \"render_quality\": {\n      \"resolution\": \"8K ultra high definition\",\n      \"render_style\": \"hyper-realistic luxury commercial render\",\n      \"glass_physics\": \"accurate refraction and internal reflections\",\n      \"liquid_simulation\": \"physically accurate fluid dynamics\",\n      \"textures\": \"ultra-detailed crystal, metal, mist, and micro-droplet textures\",\n      \"sharpness\": \"tack sharp product focus with cinematic background softness\",\n      \"noise\": \"none\",\n      \"artifacts\": \"none\"\n    },\n    \"mood\": {\n      \"tone\": \"mysterious, sensual, and ultra-premium\",\n      \"emotion\": \"luxury, seduction, elegance, timeless sophistication\"\n    },\n    \"final_output\": {\n      \"usage\": \"high-end perfume campaign and luxury magazine advertising\",\n      \"branding_focus\": \"hero product dominance with strong brand prestige\",\n      \"visual_style\": \"cinematic fragrance commercial aesthetic\"\n    }\n  }\n}",
+      "tags": [
+        "nano-banana",
+        "brand-design",
+        "gemini",
+        "video-gen"
+      ],
+      "likes": 142,
+      "retweets": 21,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2024439340693438810",
+      "url": "https://x.com/azed_ai/status/2024439340693438810",
+      "author": "@azed_ai",
+      "text": "Prompt share: Mosaic\n\n\ud83d\udcacPrompt:\nA dynamic mosaic composition featuring a [subject] built from an array of delicate [color] tiles, arranged in a precise, geometric layout on a clean white field. The intricate design offers a contemporary twist on classical mosaic art.\n\nCheck ATLs for inspiration \u2728",
+      "tags": [],
+      "likes": 200,
+      "retweets": 32,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2024450766874751356",
+      "url": "https://x.com/TechieBySA/status/2024450766874751356",
+      "author": "@TechieBySA",
+      "text": "3D Head Avatars by Nano Banana Pro on @SocialSight \ud83c\udfad\u2728\n\nPrompt\ud83d\udc47\ud83c\udffb https://t.co/pM4OEbiqrm",
+      "tags": [
+        "nano-banana"
+      ],
+      "likes": 340,
+      "retweets": 33,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2024277162652815403",
+      "url": "https://x.com/Naiknelofar788/status/2024277162652815403",
+      "author": "@Naiknelofar788",
+      "text": "GPT image 1.5 on ChatGPT\n\nPrompt\uff1a\nCreate an ultra-HD, hyper-realistic digital poster of a floating miniature island shaped like [Country], resting on white clouds in the sky. Blend iconic landmarks, natural landscapes (like [landmark 1], [landscape 2], or [landscape 3]), and cultural elements unique to [Country]. Carve \"[Country]\" into the terrain using large white 3D letters. Add artistic details like [wildlife], cinematic lighting, vivid colors, aerial perspective, and sun reflections to enhance realism",
+      "tags": [],
+      "likes": 435,
+      "retweets": 61,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2024088055896801484",
+      "url": "https://x.com/TechieBySA/status/2024088055896801484",
+      "author": "@TechieBySA",
+      "text": "3D Caricature Characters by Nano Banana Pro on @SocialSight \ud83c\udfad\u2728\n\nPrompt\ud83d\udc47\ud83c\udffb https://t.co/CJLlT1QM18",
+      "tags": [
+        "nano-banana"
+      ],
+      "likes": 470,
+      "retweets": 63,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2024161276364992515",
+      "url": "https://x.com/hewarsaber/status/2024161276364992515",
+      "author": "@hewarsaber",
+      "text": "Prompt:\n\n{\n  \"prompt\": \"A hyper-realistic {{object}} rendered as a sculptural object carved entirely from solid, optical-grade crystal glass. The object preserves its true proportions and recognizable silhouette, with precise geometry and clean edge definition appropriate to its form. It is floating in space at a slight dynamic angle, not perfectly straight, allowing light interaction across multiple surfaces.\n\nA single focused white light source enters the object from one direction, refracting through the internal volume and producing layered internal reflections, chromatic aberration, and physically accurate spectral dispersion along edges, corners, and internal transitions. Light bends, splits, and bounces naturally within the material, creating complex but controlled optical behavior.\n\nInside the glass, subtle volumetric depth is visible, including faint internal reflections, refractive distortions, micro-scratches, and tiny dust particles suspended within the material. A small, intense specular highlight appears on a sharp edge or curvature where the light strikes most directly, producing a crisp optical spark.\n\nReflections are sharp and physically accurate. The glass feels heavy, dense, and premium \u2014 never plastic, never stylized, never neon. The background is a pure black void with soft falloff and no visible environment. Lighting is minimal and studio-controlled, designed to emphasize form, refraction, internal depth, and edge clarity rather than brightness.\n\nNo text, no logos, no markings.\",\n  \"style\": {\n    \"lighting\": \"Low-key studio lighting with a single directional white light source\",\n    \"materials\": \"Optical-grade crystal glass with physically accurate refraction and dispersion\",\n    \"surface_detail\": \"Subtle micro-scratches, internal dust, realistic volumetric imperfections\",\n    \"background\": \"Pure black void\",\n    \"mood\": \"Minimal, futuristic, scientific, museum-grade artifact\",\n    \"color_behavior\": \"Rainbow dispersion only from white light refraction, never artificially colored\",\n    \"Moodboard\": \"Attached Images\"\n  },\n  \"parameters\": {\n    \"object\": \"iPod\",\n    \"orientation\": \"slightly tilted, dynamic perspective\",\n    \"refraction_intensity\": \"high but physically accurate\",\n    \"edge_sharpness\": \"crisp relative to object geometry\",\n    \"spark_intensity\": \"small, sharp specular highlight\",\n    \"glass_thickness\": \"solid, heavy volume\",\n    \"imperfection_level\": \"very subtle\"\n  },\n  \"medium\": \"Ultra-realistic 3D render\",\n  \"size\": \"1080px by 1080px\"\n}",
+      "tags": [],
+      "likes": 191,
+      "retweets": 24,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2023831149190259039",
+      "url": "https://x.com/mernit/status/2023831149190259039",
+      "author": "@mernit",
+      "text": "PSA to everyone building browser agents with @openclaw\n\ngive it a copy of your chrome profile \n\nnow it's logged into everything in your browser  \n\n(use with caution) https://t.co/NgNmXURJXK",
+      "tags": [
+        "agent"
+      ],
+      "likes": 216,
+      "retweets": 5,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2022178815955636413",
+      "url": "https://x.com/aleenaamiir/status/2022178815955636413",
+      "author": "@aleenaamiir",
+      "text": "Timeline Evolution Dioramas\n\nGemini Nano Banana Pro Prompt:\n\n\u201cCreate a clean isometric miniature 3D diorama visualizing the evolution of [TOPIC] from [START ERA] to [MODERN ERA]. Use a 45\u00b0 top-down perspective. Materials are soft and refined with realistic PBR shading.\n\nLighting is neutral and evenly balanced. Design a horizontally stepped base divided into clear time periods. Each section includes era-specific objects, tools, environments, or technology.\n\nAdd tiny stylized figures interacting with each stage with heavy facial details). Use subtle arrows or dividers to show chronological flow.\n\nBackground remains solid [BACKGROUND COLOR]. Top center text displays [TOPIC] in bold. Below it show \u201cFrom [START ERA] to [MODERN ERA].\u201d Add a minimal timeline icon underneath. Text adapts automatically for contras.\u201d",
+      "tags": [
+        "nano-banana",
+        "gemini"
+      ],
+      "likes": 614,
+      "retweets": 90,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2019796977299681757",
+      "url": "https://x.com/john_my07/status/2019796977299681757",
+      "author": "@john_my07",
+      "text": "Nano Banana Pro on Gemini and GPT Image 1.5\n\nPrompt:\n\n{\n  \"global_settings\": {\n    \"resolution\": \"8K ultra-high-definition\",\n    \"aspect_ratio\": \"3:4 vertical\",\n    \"render_style\": \"photorealistic high-end biscuit photography\",\n    \"quality\": \"luxury advertising standard\",\n    \"clarity\": \"ultra-sharp with visible fine textures\",\n    \"grain\": \"zero\",\n    \"visual_artifacts\": \"none\",\n    \"depth_of_field\": \"selective focus with soft background falloff\",\n    \"motion_capture\": \"ingredients suspended in mid-air\",\n    \"background_style\": \"clean monochrome studio backdrop\"\n  },\n\n  \"subject\": {\n    \"main_food\": \"assorted biscuit-style cookies\",\n    \"quantity\": 4,\n    \"appearance\": [\n      \"uniform baked biscuits with refined edges\",\n      \"lightly toasted surface with subtle cracks\",\n      \"visible chocolate bits and butter layers\",\n      \"dry-crisp texture typical of premium biscuits\",\n      \"precise handcrafted finish\"\n    ],\n    \"branding_rules\": [\n      \"no typography\",\n      \"no logos\",\n      \"no imprints\",\n      \"no decorative marks\",\n      \"no symbols\"\n    ]\n  },\n\n  \"secondary_elements\": {\n    \"ingredients_floating\": [\n      \"mini chocolate chips\",\n      \"biscuit crumbs\",\n      \"powdered sugar dust\"\n    ],\n    \"motion_style\": \"controlled burst with natural spread\",\n    \"distribution\": \"organic scatter surrounding the biscuits\",\n    \"particle_detail\": \"high-speed frozen motion with layered depth\"\n  },\n\n  \"composition\": {\n    \"camera_angle\": \"slightly elevated three-quarter angle\",\n    \"framing\": \"central hero focus with visual breathing space\",\n    \"spacing\": \"ample negative space for premium feel\",\n    \"focus_priority\": \"foreground biscuit in extreme sharp focus\"\n  },\n\n  \"lighting\": {\n    \"type\": \"studio-grade cinematic lighting\",\n    \"key_light\": \"soft diffused directional light\",\n    \"fill_light\": \"low-intensity fill to reveal surface detail\",\n    \"rim_light\": \"delicate edge glow for separation\",\n    \"shadows\": \"smooth and realistic with gentle falloff\"\n  },\n\n  \"color_palette\": {\n    \"background_color\": \"muted pastel teal\",\n    \"biscuit_tones\": \"light golden beige and toasted browns\",\n    \"accent_colors\": \"deep cocoa browns, soft sugar whites\",\n    \"contrast\": \"strong subject isolation from background\"\n  },\n\n  \"photography_style\": {\n    \"genre\": \"premium biscuit advertising\",\n    \"mood\": \"clean, refined, indulgent\",\n    \"cleanliness\": \"immaculate studio finish\",\n    \"post_processing\": \"subtle professional retouching, natural tones\"\n  },\n\n  \"exclusions\": [\n    \"text\",\n    \"branding\",\n    \"watermarks\",\n    \"hands\",\n    \"serving ware\",\n    \"props\",\n    \"wrappers\",\n    \"environmental elements\",\n    \"illustration\",\n    \"cartoon rendering\"\n  ]\n}",
+      "tags": [
+        "nano-banana",
+        "brand-design",
+        "gemini"
+      ],
+      "likes": 154,
+      "retweets": 19,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2019852666567029072",
+      "url": "https://x.com/miilesus/status/2019852666567029072",
+      "author": "@miilesus",
+      "text": "Amazing prompt from @egeberkina \u2665\ufe0f\n\nStranger Things avatar edition\n\nPrompt: \n{\n  \"task\": \"image_style_transfer_3d_character\",\n  \"input\": {\n    \"source_image\": \"USER_UPLOADED_IMAGE\",\n    \"preserve_identity\": true,\n    \"preserve_pose\": true,\n    \"preserve_composition\": true,\n    \"preserve_clothing\": true,\n    \"preserve_accessories\": true\n  },\n  \"style_reference\": {\n    \"render_style\": \"stylized_3d_character\",\n    \"aesthetic\": \"soft_minimal_cartoon_3d\",\n    \"inspiration\": [\n      \"pixar_like_but_more_minimal\",\n      \"toy_figure_render\",\n      \"clean_product_character_design\"\n    ]\n  },\n  \"character_design\": {\n    \"skin\": {\n      \"material\": \"smooth_matte_plastic\",\n      \"texture\": \"soft_uniform\",\n      \"subsurface_scattering\": \"gentle\"\n    },\n    \"facial_features\": {\n      \"eyes\": \"half_closed_bored_confident_expression\",\n      \"eyelids\": \"heavy\",\n      \"nose\": \"rounded_simplified\",\n      \"mouth\": \"flat_neutral\",\n      \"ears\": \"simplified_rounded\"\n    },\n    \"emotion\": \"cool_bored_unimpressed\"\n  },\n  \"clothing\": {\n    \"source\": \"exact_from_uploaded_image\",\n    \"lock_outfit\": true,\n    \"fit\": \"unchanged\",\n    \"fabric_translation\": \"3d_stylized_equivalent_only\",\n    \"no_replacement\": true,\n    \"no_enhancement\": true,\n    \"no_stylization_override\": true\n  },\n  \"accessories\": {\n    \"source\": \"exact_from_uploaded_image\",\n    \"lock_accessories\": true,\n    \"allow_only_existing\": true,\n    \"no_new_accessories\": true,\n    \"no_removal\": true,\n    \"no_addition\": true\n  },\n  \"lighting\": {\n    \"setup\": \"studio_softbox\",\n    \"shadows\": \"very_soft\",\n    \"contrast\": \"low\",\n    \"highlights\": \"subtle\"\n  },\n  \"background\": {\n    \"type\": \"solid_color\",\n    \"color\": \"red\"\n  },\n  \"camera\": {\n    \"angle\": \"front_facing\",\n    \"framing\": \"medium_close_up\",\n    \"lens\": \"50mm_equivalent\",\n    \"distortion\": \"none\"\n  },\n  \"render_quality\": {\n    \"resolution\": \"high\",\n    \"edges\": \"clean\",\n    \"noise\": \"none\",\n    \"realism_balance\": \"stylized_over_realistic\"\n  },\n  \"output\": {\n    \"consistency\": \"very_high\",\n    \"style_strength\": \"strong\",\n    \"photorealism\": false,\n    \"strict_constraints\": true\n  }\n}",
+      "tags": [],
+      "likes": 246,
+      "retweets": 32,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2019794602551869512",
+      "url": "https://x.com/kingofdairyque/status/2019794602551869512",
+      "author": "@kingofdairyque",
+      "text": "Prompt \nHigh-resolution Editorial Angle Reference Sheet. Perfect 3x3 grid. Aspect ratio 4:5. Strictly use attached selfie as identity reference. Maintain 100% facial consistency across all 9 panels (same face, age, hair, skin tone, proportions). Wardrobe (fixed for all panels): Oversized red suit jacket and trousers, white dress shirt, black necktie. Clean editorial oversized fit. Background: neutral light-grey studio cyclorama. Lighting: soft professional studio lighting with subtle https://t.co/nrdoPrFaPh: 85mm portrait look, shallow depth of field, sharp focus on face and outfit. Composition: centered subject in every cell, consistent framing, balanced spacing. Grid labels: clean white sans-serif text at bottom center of each cell showing the angle. Row 1 (Top): 1. Front Medium \u2014 front-facing waist-up, direct gaze. 2. Close-Up \u2014 extreme close-up on face and eyes. 3. Three-Quarter \u2014 3/4 turn of torso and face. Row 2 (Middle): 4. Profile \u2014 exact side profile.5. Low Angle Full \u2014 full body from slightly below. 6. High Angle \u2014 camera slightly above. Row 3 (Bottom): 7. Over Shoulder \u2014 over-the-shoulder look back. 8. Dutch Tilt \u2014 slight camera tilt. 9. Mid Walk \u2014 natural mid-step candid pose. Style: editorial fashion photography, cinematic, high-end. Render quality: ultra photorealistic, sharp text, visible fabric texture, natural skin, consistent lighting. Negative prompts: identity change, distorted anatomy, extra limbs, busy background.",
+      "tags": [],
+      "likes": 318,
+      "retweets": 46,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2019879789096489186",
+      "url": "https://x.com/AllaAisling/status/2019879789096489186",
+      "author": "@AllaAisling",
+      "text": "Prompt Studio: Archaeology of Flavor, with Nano Banana Pro, in Firefly\n\nA single [DISH] suspended in space, cross-sectioned to reveal its complete archaeology of flavor. Each layer labeled with origin: the salt from [REGION], the spice traded along [ROUTE], the technique inherited from [CULTURE]. Ingredients maintain their identity while merging\u2014you can trace the tomato's journey from vine to sauce, the grain's path from field to plate. Heat signatures glow where cooking transformed raw into ready. Time is visible: the hours of braising, the generations of refinement, the moment of plating. Flavor compounds drift upward as aromatic architecture. The dish exists simultaneously as ingredients, process, and completion. Dramatic rimlight, steam rising as visible narrative, 8K, the meal as memoir.\n\nCheck ALTs for ideas \ud83d\udc47 @AdobeFirefly",
+      "tags": [
+        "nano-banana"
+      ],
+      "likes": 115,
+      "retweets": 12,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2019788303214776494",
+      "url": "https://x.com/lloydcreates/status/2019788303214776494",
+      "author": "@lloydcreates",
+      "text": "Nano Banana Pro\nGlass Prismatic Tech\n\nPrompt \ud83d\udc47\n\n{\n  \"image_generation_request\": {\n    \"subject\": \"[INSERT PRODUCT HERE]\",\n    \"environment\": {\n      \"background\": \"A smooth, professional dual-tone gradient transition between #111B24 and #CAEFFF\",\n      \"lighting\": \"High-contrast studio lighting with bright rim highlights to emphasize glossy textures\"\n    },\n    \"style_elements\": {\n      \"aesthetic\": \"Y2K Frutiger Aero meets modern hyper-realism\",\n      \"optical_effects\": [\n        \"Dynamic glass refraction\",\n        \"Prismatic chromatic aberration at the edges of transparent objects\",\n        \"Iridescent lens flares\",\n        \"Distorted glass overlays floating in the foreground\"\n      ],\n      \"composition\": \"Floating, gravity-defying arrangement with a wide-angle perspective\",\n      \"textures\": \"Polished chrome, transparent acrylic, and high-gloss plastic\"\n    },\n    \"technical_specs\": {\n      \"resolution\": \"8k UHD\",\n      \"render_engine\": \"Octane Render style\",\n      \"detailing\": \"Macro photography focus, hyper-detailed mechanical parts\"\n    }\n  }\n}",
+      "tags": [
+        "nano-banana"
+      ],
+      "likes": 393,
+      "retweets": 36,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2019779947020026325",
+      "url": "https://x.com/AmirMushich/status/2019779947020026325",
+      "author": "@AmirMushich",
+      "text": "Nano Banana smart prompt:\n\nEditorial fashion campaign \n\nPrompt \ud83d\udc47 https://t.co/SCb5gqiVhi",
+      "tags": [
+        "nano-banana"
+      ],
+      "likes": 387,
+      "retweets": 38,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2019637570133717072",
+      "url": "https://x.com/oggii_0/status/2019637570133717072",
+      "author": "@oggii_0",
+      "text": "Gemini Nano Banana Pro.\n\nPrompt:A hyper-realistic beauty product photograph of a pink \u201cLANEIGE Lip Sleeping Mask\u201d jar placed at the center of a vibrant pastel-pink surface covered in fresh water droplets, the jar upright with a frosted pink lid and glossy translucent body, surrounded organically by delicate flowers including purple blossoms, pale lilies, yellow sprigs, and green leaves arranged diagonally around the product, soft diffused studio lighting from above creating gentle highlights and natural shadows, moisture beads sparkling across the background for a fresh dewy feel, clean skincare editorial aesthetic, feminine and luxurious mood, balanced flat-lay composition, shallow depth of field, ultra-detailed textures, photorealistic, high-end cosmetic advertising style, 8K quality",
+      "tags": [
+        "nano-banana",
+        "gemini",
+        "video-gen"
+      ],
+      "likes": 310,
+      "retweets": 34,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2016194288716284015",
+      "url": "https://x.com/DilumSanjaya/status/2016194288716284015",
+      "author": "@DilumSanjaya",
+      "text": "Started with a few images I found by searching on Midjourney, then cleaned them up with Nano Banana. https://t.co/hjZSLwq515",
+      "tags": [
+        "midjourney",
+        "nano-banana"
+      ],
+      "likes": 385,
+      "retweets": 11,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "1906736147310547166",
+      "url": "https://x.com/d4m1n/status/1906736147310547166",
+      "author": "@d4m1n",
+      "text": "[Bonus]\n8. Elysia: premium fashion e-commerce\n\n(I persoanlly didn't like this one that much, but it is a different style so worth mentioning)\n\n[Needs image attached, see prev post in thre\u00e1d]\n\nPrompt: \n\nCreate an image of a sheet with the branding overview for a company, incorporating the elements illustrated below.\nThere's a template attached. Use a similar layout but none of the styles in it.\nOutput as \"bento box\" apple design.\n\nFollow these rules:\n1. a logo, and logotype. Label should be \"Logo\"\n2. colors palette with simple color swatches in a simple way. Label should be \"Color Palette\"\n3. fonts (just 2 examples and font name). Label should be \"Fonts\"\n4. gradient examples light & dark mode. Label should be \"Gradients\"\n5. 5. 6 icon examples. Label should be \"Icons\"\n6. an on-brand image example. Label should be \"Illustration\"\n7. Be concise with text.\n8. make the sheet beautifully and modern designed incorporating colors and brand elements, also for the background of the sheet itself\n9. for style use  elegant, expensive, luxury, gradient, glassmorphism\n\nHere are the specs:\n\n# Elysia Brand Design Manual\n\n## Brand Overview\nElysia is a premium fashion e-commerce platform positioned as a sophisticated rival to Zalando. Targeting discerning fashion consumers who value quality, curation, and elevated style, Elysia offers a more exclusive and high-end alternative to mainstream fashion retailers. The brand embodies elegant minimalism with subtle luxury touchpoints throughout the customer experience.\n\n## Brand Strategy & Final Decisions\n\n### Logo\nThe Diamond Frame concept has been selected as Elysia's primary logo. It features a precision-crafted diamond/rhombus shape in Burnished Gold framing the \"ELYSIA\" wordmark in Playfair Display. This geometric emblem connotes luxury and premium positioning while creating a distinctive, memorable brand mark that works across all applications.\n\n### Typography\n- Primary (Headings): Playfair Display - a contemporary serif with high-contrast strokes\n  - Weights: Regular, Bold, Light\n  - H1: 48-56px, H2: 36-42px, H3: 28-32px, H4: 22-24px\n- Secondary (Body): Avenir - a humanist sans-serif balancing modernity with elegance\n  - Weights: Light, Regular, Medium\n  - Body: 16-18px, Small: 14px, Buttons: 16-20px, Navigation: 16px\n\n### Color Palette\n- Primary: Deep Sapphire (#0F2E4C) - authority, exclusivity, depth\n- Secondary: \n  - Burnished Gold (#D4AF37) - luxury, achievement\n  - Soft Ivory (#F8F4E3) - elegance, simplicity\n  - Rich Merlot (#7D2027) - sophistication, passion\n  - Charcoal Gray (#333333) - professionalism, editorial quality\n\n### Graphics\nThe Flowing Fabric Abstract and Geometric Thread Pattern will serve as primary graphic elements across marketing materials. The Editorial Fashion Silhouettes will be used for specific content highlighting styling and fashion expertise.\n\n### App Icon\nThe Elysia Diamond Icon - featuring the geometric diamond in Burnished Gold against a Deep Sapphire background with a subtle \"E\" formed by negative space.\n\n## Brand Style Direction\nThe overall aesthetic is defined by minimalist elegance with thoughtful luxury details. The visual language balances negative space with rich, deep colors and precise geometric elements. Photography should be editorial in quality with a focus on texture, craftsmanship, and sophisticated styling.\n\nAll brand communications should embody an elevated tone that is knowledgeable but never pretentious, sophisticated yet approachable. Layouts should feature generous white space, precise alignment, and considered typographic hierarchies.\n\nDigital interfaces should prioritize intuitive navigation with subtle luxury touchpoints, like the Thread Pattern as a loading animation or the Fabric Abstract as transitional elements. Animations should be smooth and deliberate, never flashy.\n\nThe Elysia brand aims to create a sense of discovery and curation that makes customers feel that they've found something special\u2014an exclusive alternative to mainstream fashion platforms that truly understands quality and style.",
+      "tags": [
+        "brand-design"
+      ],
+      "likes": 21,
+      "retweets": 0,
+      "synced_at": "2026-02-24"
+    },
+    {
+      "id": "2027953432326197508",
+      "url": "https://x.com/VadimStrizheus/status/2027953432326197508",
+      "author": "@VadimStrizheus",
+      "text": "this is what a company looks like in 2026.\n\nnot people. not offices. not salaries.\n\na folder.\n\n.claude/agents/\nengineering/\nmarketing/\ndesign/\nops/\ntesting/\n\nevery role. every department. every function.\n\nall .md files.\n\ni have 12 of these running in OpenClaw right now.\n\nthe org chart is dead. the directory is the new company.",
+      "extracted_links": [],
+      "tags": [
+        "claude"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 4030,
+      "retweets": 398,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2028115571724660920",
+      "url": "https://x.com/AmirMushich/status/2028115571724660920",
+      "author": "@AmirMushich",
+      "text": "Nano Banana smart prompt:\n\nModular typographic brand poster design \n\nPrompt \ud83d\udc47 https://t.co/zmUPOdHLzr",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2028115571724660920/photo/1"
+      ],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 1131,
+      "retweets": 91,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027798913516761522",
+      "url": "https://x.com/AmirMushich/status/2027798913516761522",
+      "author": "@AmirMushich",
+      "text": "Nano Banana smart prompt:\n\nFont masking poster design\n\nPrompt \ud83d\udc47 https://t.co/4jFnNQ0Oaq",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2027798913516761522/photo/1"
+      ],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 1417,
+      "retweets": 126,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027470188644626803",
+      "url": "https://x.com/Arminn_Ai/status/2027470188644626803",
+      "author": "@Arminn_Ai",
+      "text": "Commercial Tear Reveal Concept\n\nWith Nano Banana 2 on @higgsfield_creo\n\nPrompt \ud83d\udc47\nA photorealistic, highly detailed commercial product photograph of a standard aluminum [Type of Soda Can] centered against a minimal, textured [Background Color] paper background, with subtle fibers visible. A single, continuous horizontal paper-tear strip runs across the entire width of the frame, seamless from the far-right edge to the far-left edge. The torn channel cuts through the metal body of the can and continues across the background on both sides with a barely perceptible and minimal diagonal slope towards the upper-left. The tear channel is significantly broader, revealing a dense, glistening, and vibrant layer of [Description of Fruit Segments/Sacs/Berries] tightly packed inside. Near the extreme far-left end of this tear, the paper is neatly rolled into a tight, realistic coil that occupies almost the entire left margin. The can features a newly designed, minimalist branding: the upper portion has a stylized, abstract line-art illustration of [Fruit Branch/Plant] in a contrasting [Ink Color], set against a subtle matte geometric [Pattern Type] pattern on the can surface. Below this, the brand name \"[Brand Name]\" is printed in an elegant, modern dark typography, with smaller technical text \"330ml - NATURAL EXTRACT\" and a small \"Recyclable\" logo. A small, detailed graphic of the fruit is located below the torn path. The lighting is soft and cinematic, casting delicate drop shadows beneath the torn paper edges and the large left coil. 8k resolution, macro details on fibrous paper and glossy fruit texture.",
+      "extracted_links": [],
+      "tags": [
+        "brand-design"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 569,
+      "retweets": 58,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027336259040133499",
+      "url": "https://x.com/_vmlops/status/2027336259040133499",
+      "author": "@_vmlops",
+      "text": "Check out Antigravity Awesome Skills - a massive library with 900+ AI agent skills for Claude, Copilot, Gemini, Cursor, and more\n\nAutomate workflows, search faster, manage GitHub tasks &amp; unlock your AI\u2019s full potential all in one place\n\nhttps://t.co/rbNXLl9OU8 https://t.co/9sDGRBlS7x",
+      "extracted_links": [
+        "https://github.com/sickn33/antigravity-awesome-skills",
+        "https://x.com/_vmlops/status/2027336259040133499/photo/1"
+      ],
+      "tags": [
+        "claude",
+        "gemini",
+        "workflow"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 1284,
+      "retweets": 193,
+      "synced_at": "2026-03-02",
+      "web_content": {
+        "title": "GitHub - sickn33/antigravity-awesome-skills: The Ultimate Collection of 900+ Agentic Skills for Claude Code/Antigravity/Cursor. Battle-tested, high-performance skills for AI agents including official skills from Anthropic and Vercel.",
+        "description": "The Ultimate Collection of 900+ Agentic Skills for Claude Code/Antigravity/Cursor. Battle-tested, high-performance skills for AI agents including official skills from Anthropic and Vercel. - sickn33/antigravity-awesome-skills",
+        "content_preview": "Skip to content Navigation Menu Toggle navigation Sign in Appearance settings Search or jump to... Search code, repositories, users, issues, pull requests... Search Clear Search syntax tips Provide feedback We read every piece of feedback, and take your input very seriously. Include my email address so I can be contacted Cancel Submit feedback Saved searches Use saved searches to filter your results more quickly Name Query To see all available qualifiers, see our documentation . Cancel Create saved search Sign in Sign up Appearance settings Resetting focus You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} sickn33 / antigravity-awesome-skills Public Notifications You must be signed in to change notification settings Fork 3.2k Star 17.7k The Ultimate Collection of 900+ Agentic Skills fo"
+      }
+    },
+    {
+      "id": "2027021107015143498",
+      "url": "https://x.com/azed_ai/status/2027021107015143498",
+      "author": "@azed_ai",
+      "text": "Nano Banana Pro prompt share\n\nCreate cool ads using this prompt \ud83d\udc47\ncreated using @LeonardoAI https://t.co/QbYPszfM9q",
+      "extracted_links": [
+        "https://x.com/azed_ai/status/2027021107015143498/photo/1"
+      ],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 556,
+      "retweets": 58,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027155305378074960",
+      "url": "https://x.com/OdinLovis/status/2027155305378074960",
+      "author": "@OdinLovis",
+      "text": "To celebrate nano-banana-2 launching on @fal , I built FalSprite, sprite sheet generator that turns a text prompt into game-ready animations.                                                                                       \n                                                                                                                                                                                                                                                         \n  One https://t.co/SpUceQWzbJ key powers the whole pipeline:                                                                                                                                                                                                              \n  \u2192 nano-banana-2 for image generation                      \n  \u2192 BRIA for background removal\n  \u2192 OpenRouter LLM for prompt rewriting\n\n  ~$0.20 per generation. Try it live or fork it:\n\n  \ud83d\udd17 https://t.co/GAbZTKokVG\n  \ud83d\udd17 https://t.co/jLQoHGg8Sq\n\n  Thanks @BlendiByl  for the help on this \ud83d\ude4f",
+      "extracted_links": [
+        "https://fal.ai/",
+        "https://falsprite.vercel.app/",
+        "https://github.com/lovisdotio/falsprite"
+      ],
+      "tags": [
+        "image-gen",
+        "workflow"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 1139,
+      "retweets": 108,
+      "synced_at": "2026-03-02",
+      "web_content": {
+        "title": "Generative AI APIs | Run Img, 3D, Video AI Models 4x Faster | fal.ai",
+        "description": "Easiest & most cost-effective way to use Gen AI. fal.ai is how devs integrate dozens of generative media models. FLUX, King, Hailuo +600 more",
+        "content_preview": "Nano Banana 2 is here \ud83c\udf4c 4x faster, lower cost, better quality fal logo Explore Documentation Pricing Enterprise Research Grants Contact Sales Login Model Gallery Documentation Pricing Enterprise Research Grants Get started Contact Sales Generative media platform for developers. The world's best generative image, video, and audio models, all in one place. Develop and fine-tune models with serverless GPUs and on-demand clusters. Get started Contact Sales Trusted by over 1,500,000 developers and leading companies. Enterprise Scale The world's largest generative media model gallery Choose from 1,000+ production ready image, video, audio and 3D models. Build products using fal model apis . Scale custom AI models with fal serverless Access 1000s of H100, H200 and B200 VMs with fal compute . Explore all models Nano Banana 2 Kling O3 Image to Video [Pro] Kling Video v3 Image to Video [Pro] Nano Banana Pro Build, deploy, train. 1000+ generative media models. Ready for production. Explore a rich"
+      }
+    },
+    {
+      "id": "2026801420872093708",
+      "url": "https://x.com/Hesamation/status/2026801420872093708",
+      "author": "@Hesamation",
+      "text": "this Obsidian + AI is the new hot combo.\nfew people know that the CEO of Obsidian @kepano has made multiples skills for Claude Code and Codex that you can use right now both for your codebase and your personal vault. https://t.co/pshaSsfcj6",
+      "extracted_links": [
+        "https://x.com/Hesamation/status/2026801420872093708/photo/1"
+      ],
+      "tags": [
+        "claude"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 3111,
+      "retweets": 213,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2026461256677245131",
+      "url": "https://x.com/internetvin/status/2026461256677245131",
+      "author": "@internetvin",
+      "text": "Here's 22 of the commands I am using with Obsidian and Claude Code with descriptions. \n\nI will turn this into something interactive soon so you can click the commands and then see the full prompts. https://t.co/C0y6kN9mNF",
+      "extracted_links": [
+        "https://x.com/internetvin/status/2026461256677245131/photo/1"
+      ],
+      "tags": [
+        "claude"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 1307,
+      "retweets": 77,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2026264341419528643",
+      "url": "https://x.com/ihtesham2005/status/2026264341419528643",
+      "author": "@ihtesham2005",
+      "text": "\ud83d\udea8 Someone just built a tool that turns any GitHub repo into an interactive knowledge graph and open sourced it for free.\n\nIt's called GitNexus. Think of it as a visual X-ray of your codebase but with an AI agent you can actually talk to.\n\nHere's what it does inside your browser:\n\n\u2192 Parses your entire GitHub repo or ZIP file in seconds\n\u2192 Builds a live interactive knowledge graph with D3.js\n\u2192 Maps every function, class, import, and call relationship\n\u2192 Runs a 4-pass AST pipeline: structure \u2192 parsing \u2192 imports \u2192 call graph\n\u2192 Stores everything in an embedded KuzuDB graph database\n\u2192 Lets you query your codebase in plain English with an AI agent\n\nHere's the wildest part:\n\nIt uses Web Workers to parallelize parsing across threads so a massive monorepo doesn't freeze your tab.\n\nThe Graph RAG agent traverses real graph relationships using Cypher queries not embeddings, not vector search. Actual graph logic.\n\nAsk it things like \"What functions call this module?\" or \"Find all classes that inherit from X\" and it traces the answer through the graph.\n\nThis is the kind of code intelligence tool enterprise teams pay thousands per month for.\n\nIt runs entirely in your browser. Zero server. Zero cost.\n\nWorks with TypeScript, JavaScript, and Python.\n\n100% Open Source. MIT License.",
+      "extracted_links": [],
+      "tags": [
+        "workflow"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 3285,
+      "retweets": 444,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2026189291085607181",
+      "url": "https://x.com/MengTo/status/2026189291085607181",
+      "author": "@MengTo",
+      "text": "Can we talk about how insane Gemini 3.1 Pro is at webgl https://t.co/brXhfd9Wy7",
+      "extracted_links": [
+        "https://x.com/MengTo/status/2026189291085607181/video/1"
+      ],
+      "tags": [
+        "gemini"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 5259,
+      "retweets": 235,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2026335537888702627",
+      "url": "https://x.com/DataChaz/status/2026335537888702627",
+      "author": "@DataChaz",
+      "text": "PowerPoint is officially dead.\n\nWith Gemini Pro 3.1, anyone can now design breathtaking slide decks in seconds \ud83e\udd2f\n\nSteal the prompt below \ud83e\uddf5\u2193 https://t.co/3Q9G7kykus",
+      "extracted_links": [
+        "https://x.com/DataChaz/status/2026335537888702627/video/1"
+      ],
+      "tags": [
+        "gemini"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 462,
+      "retweets": 53,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2028033835993112919",
+      "url": "https://x.com/alex_prompter/status/2028033835993112919",
+      "author": "@alex_prompter",
+      "text": "\ud83d\udea8 Holy shit\u2026 Stanford just exposed that every major AI company is using your private conversations to train their models by default.\n\nThey analyzed the privacy policies of OpenAI, Google, Meta, Anthropic, Microsoft, and Amazon. Reviewed 28 separate documents across all 6 companies. The findings are worrisome.\n\nEvery prompt you type. Every file you upload. Every personal detail you share. All of it feeds directly into model training the moment you hit send.\nThat health question you asked \n\nChatGPT at 2am? Training data. \n\nLegal situation you described to Claude? Training data. \n\nThe photo you uploaded to Gemini? Training data.\n\nSome companies retain your conversations INDEFINITELY. Amazon, Meta, and OpenAI have no confirmed deletion timeline for certain chat data. Your most private conversations could sit on their servers forever.\n\nIt gets worse for kids. Four out of six companies allow children aged 13-18 to use their chatbots, and most don\u2019t treat children\u2019s data any differently. Kids\u2019 conversations are likely getting fed into model training by default. Kids who can\u2019t legally consent to it.\n\nHere\u2019s something most people missed: enterprise customers are opted OUT of training by default. You, the consumer paying $20/month? Opted IN. Companies paying thousands? \n\nProtected automatically. There\u2019s a two-tiered privacy system and you\u2019re on the wrong side of it.\n\nOpenAI even frames the opt-in with guilt. Their settings page says \u201cImprove the model for everyone.\u201d Stanford\u2019s researchers flagged this as a textbook dark pattern designed to make you feel bad for protecting your own data.\n\nMeta\u2019s contractors told reporters they routinely see identifiable personal information in the chat data they review. Journalists were able to positively identify at least one real person from chat transcripts shared with them.\n\nThe privacy policies themselves? Stanford had to dig through 6 separate documents just for OpenAI alone. Most real disclosures were buried in sub-policies no normal person would ever find. The researchers said it was challenging for THEM to piece it together. For consumers? \u201cPractically impossible.\u201d\n\nOnly Microsoft explicitly stated they try to remove personal data like names, phone numbers, and addresses before training. \n\nThe rest are either vague about it or completely silent.",
+      "extracted_links": [],
+      "tags": [
+        "claude",
+        "gemini",
+        "chatgpt"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 5167,
+      "retweets": 2784,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027787837639410110",
+      "url": "https://x.com/godofprompt/status/2027787837639410110",
+      "author": "@godofprompt",
+      "text": "Richard Feynman had one superpower: making the complex feel obvious.\n\nI reverse-engineered his entire teaching method into a Claude prompt system.\n\nUse it to understand anything in under 10 minutes (Save this for later): https://t.co/3pEwBFX2QQ",
+      "extracted_links": [
+        "https://x.com/godofprompt/status/2027787837639410110/photo/1"
+      ],
+      "tags": [
+        "claude"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 880,
+      "retweets": 126,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2019073081881293302",
+      "url": "https://x.com/AmirMushich/status/2019073081881293302",
+      "author": "@AmirMushich",
+      "text": "50 design prompts from ex-Warner designer (Nano Banana Pro)",
+      "extracted_links": [],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 5721,
+      "retweets": 638,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027393294469128313",
+      "url": "https://x.com/AmirMushich/status/2027393294469128313",
+      "author": "@AmirMushich",
+      "text": "Nano Banana smart prompt:\n\nLuxury merch concept\n\nWorks with: \nfashion, sports, lifestyle\n\nOne brand variable \u2192 autonomous fabric pattern + logo treatment + material + color\n\nPrompt \ud83d\udc47 https://t.co/epFrtU9qL3",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2027393294469128313/photo/1"
+      ],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 1.0,
+      "likes": 442,
+      "retweets": 39,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2026270010814136482",
+      "url": "https://x.com/Kashberg_0/status/2026270010814136482",
+      "author": "@Kashberg_0",
+      "text": "Google Gemini Nano Banana Pro \n\nPrompt 1 \u2013 Minimal Luxury Skincare Product\n\nMinimalist studio product photography of an amber glass dropper serum bottle with white cap, labeled \u201cma:nyo Galac Whitening Vita Serum\u201d, placed between large textured white stones, soft beige background, warm sunlight casting natural shadows, subtle golden glow reflecting through the glass, small delicate dried flowers beside the bottle, glossy reflective surface, high-end skincare advertisement, ultra-realistic, 85mm lens, shallow depth of field, soft diffused lighting, clean aesthetic, 8k resolution.\n\n\u2e3b\n\nPrompt 2 \u2013 Warm Glow Stone Setup\n\nPremium cosmetic product shot of an orange serum bottle with dropper, centered between sculptural white rocks, warm light glowing from behind the right stone creating a soft amber rim light, minimal neutral background, delicate beige flowers placed behind, glossy table reflection, luxury skincare campaign style, cinematic lighting, high detail texture, soft shadows, modern minimal composition, photorealistic, studio lighting, 8k.\n\n\u2e3b\n\nPrompt 3 \u2013 Symmetrical Clean Composition\n\nHigh-end skincare product photography, transparent amber serum bottle with white dropper cap, centered composition, surrounded by white organic stones, subtle golden light illuminating from behind one rock, soft pastel flowers in background, neutral matte backdrop, reflective surface, natural sunlight effect, soft contrast, commercial beauty ad style, ultra sharp focus, shallow depth of field, realistic textures, 85mm photography.\n\n\u2e3b\n\nPrompt 4 \u2013 Angled Editorial Shot\n\nLuxury beauty editorial shot of an amber glass vitamin serum bottle slightly tilted and resting against white textured rocks, warm internal glow effect behind the stones, soft natural sunlight from the side, muted beige background, minimal dried floral accent, glossy reflection on surface, modern Korean skincare aesthetic, clean branding, photorealistic, high detail, soft cinematic shadows, 8k resolution.",
+      "extracted_links": [],
+      "tags": [
+        "gemini",
+        "brand-design"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 0.956,
+      "likes": 190,
+      "retweets": 33,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027393296603992332",
+      "url": "https://x.com/AmirMushich/status/2027393296603992332",
+      "author": "@AmirMushich",
+      "text": "Prompt: \n(access Nano Banana here: https://t.co/EY9xacrmOP) \n\n[BRAND NAME]. Act as a fashion photographer and creative director shooting a high-end editorial lookbook for a bespoke football jersey designed by this brand.\nTHE SUBJECT & COMPOSITION (FLOATING & ANGLED):\nA single, premium custom football jersey is floating suspended in mid-air, centered in the frame. There is no hanger visible.\nCrucial Angle: The jersey is NOT presented flatly frontal. It is rotated slightly (approximately 15 degrees angled view) to show depth, form, and a dynamic profile. Despite floating, the fabric must show realistic weight, deep gravity-defying folds, creases, and natural wrinkles. It must feel like a real, heavy garment frozen in time, not a stiff 3D model.\nBRANDED DESIGN & AESTHETICS:\nThe jersey's design is a sophisticated interpretation of [BRAND NAME]'s visual identity.\nBranding Placement: The official [BRAND NAME] logo is authentically applied as the main club crest on the chest (e.g., embroidered patch or high-quality heat transfer).\nMATERIALITY & TEXTURE (CRITICAL):\nThe focus remains on luxurious, tactile textures.\nFabric: A heavyweight, retro-inspired athletic cotton-blend or technical knit with a visible, coarse weave structure.\nENVIRONMENT & BACKGROUND (WHITE STUDIO):\nThe jersey floats within an abstract, infinite white photo studio cyclorama space. The background is completely seamless, pure, clean white, and minimalist, with absolutely zero distractions, placing total focus on the suspended garment.\nLIGHTING & PHOTOGRAPHY STYLE:\nStyle: Hyper-realistic editorial fashion photography. Clean, high-key aesthetic.\nLighting: sophisticated studio lighting. Soft, diffused light that sculpts the folds of the fabric and highlights the texture against the pure white background. Subtle soft shadows might be cast on the jersey itself to define its form in the white space.",
+      "extracted_links": [
+        "https://ltx.studio/"
+      ],
+      "tags": [
+        "brand-design"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 0.86,
+      "likes": 52,
+      "retweets": 4,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027798919044853902",
+      "url": "https://x.com/AmirMushich/status/2027798919044853902",
+      "author": "@AmirMushich",
+      "text": "Prompt:  \n(access Nano Banana 2 here: https://t.co/EY9xacrmOP)\n\n[BRAND NAME]. Act as a Senior Editorial Designer and Typographer.\n\nPHASE 1: TYPOGRAPHIC MASK (THE \"WINDOW\" EFFECT).\n\n- Core Element: Use the most iconic slogan or the name of [BRAND NAME] as a massive, ultra-bold, heavy sans-serif typographic mask.\n\n- Layout: The letters must be giant, filling the entire vertical frame from edge to edge with tight kerning.\n\n- Concept: The text acts as a \"cut-out\" window. The background is solid white, and the photographic subject is visible ONLY through the letterforms.\n\nPHASE 2: DYNAMIC SUBJECT LOGIC.\n\n- Subject Selection:\n\n- Detail: Ensure a high-contrast element (like a red shoe or a glowing headlight) is visible through one of the letters as a focal point.\n\nPHASE 3: SOPHISTICATED MUTED PALETTE.\n\n- Atmosphere: Use a \"Refined Muted\" color scheme.\n\n- Tones: Soft slate blues, charcoal greys, and creamy off-whites for the photography inside the mask.\n\n- Accent: Identify one sharp, saturated accent color belonging to [BRAND NAME] and apply it to a single key object visible through the text.\n\nPHASE 4: PHOTOGRAPHY & LIGHTING.\n\n- Lighting: Soft-box studio lighting. Diffused shadows and gentle highlights to create a cinematic, high-end editorial feel.\n\n- Finish: Clean, matte texture with zero visual noise. High-definition photographic quality.\n\nPHASE 5: MINIMALIST BRANDING.\n\n- Accents: Add a tiny minimalist logo and a small vertical tagline in a clean, microscopic sans-serif font near the corners.\n\n- Year: Include the year \"2026\" in a subtle, elegant font to mimic a limited-edition look.",
+      "extracted_links": [
+        "https://ltx.studio/"
+      ],
+      "tags": [
+        "brand-design"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 0.846,
+      "likes": 132,
+      "retweets": 7,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027645181538025847",
+      "url": "https://x.com/Sheldon056/status/2027645181538025847",
+      "author": "@Sheldon056",
+      "text": "Nano Banana Pro + Kling 3.0 on @yapper_so \n\nPrompt: Luxury skincare commercial, ultra-premium aesthetic. Use the provided product image as the exact reference for bottle shape, label design, liquid tone, reflections, and overall styling.\n\nThe bottle stands perfectly upright at the center of the frame, surrounded by a glossy liquid surface with smooth, elegant ripples. Soft fluid splashes form a graceful crown around the base, catching light like crystal. Background is a dreamy pastel aqua-to-soft lavender gradient with a silky, creamy atmosphere and subtle mist particles floating in the air.\n\nCamera motion:\nSlow, continuous 360-degree cinematic orbit around the product. Movement is smooth, controlled, and hypnotic. Constant speed throughout. No shaking, no zooming, no speed changes. The product remains perfectly centered and stable at all times.\n\nFraming:\nMid close-up beauty shot. Bottle remains vertical and motionless, hero focus.\n\nLighting:\nHigh-end studio lighting, soft diffused glow with gentle highlights and glossy reflections. Subtle rim light to outline the bottle. Liquid and glass look luminous, hydrated, and silky.\n\nMood & style:\nSensual, elegant, and premium beauty campaign. Smooth motion, glossy textures, soft reflections, cinematic depth of field, slow-motion feel, luxury skincare advertisement, 4K photorealistic, polished commercial look.",
+      "extracted_links": [],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 0.815,
+      "likes": 249,
+      "retweets": 33,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027824897431392456",
+      "url": "https://x.com/AmirMushich/status/2027824897431392456",
+      "author": "@AmirMushich",
+      "text": "3 steps to create such vids:\n\n1. Midjourney -&gt; image generation\n2. Nano Banana on LTX -&gt; font design\n3. Editing &amp; SFX -&gt; any editing program\n\nPrompts &amp; font settings \ud83d\udc47 https://t.co/HdztZJl4uf",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2027824897431392456/video/1"
+      ],
+      "tags": [
+        "midjourney",
+        "image-gen"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 0.742,
+      "likes": 126,
+      "retweets": 8,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027120746468618702",
+      "url": "https://x.com/AmirMushich/status/2027120746468618702",
+      "author": "@AmirMushich",
+      "text": "> be the typography designer:\n\n> drive about 60% of the initial impression \n> and up to 40% of perceived product quality\n> boost positive consumer response by ~13% by changing only the typeface\n> increase perceived relevance by 13% \n> increase the brand attraction 2x\n> make 75% of consumers pick the product packaged with the appropriate font design\u200b\n\nStart here \ud83d\udc47",
+      "extracted_links": [],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 0.664,
+      "likes": 60,
+      "retweets": 2,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2028068337427603741",
+      "url": "https://x.com/AmirMushich/status/2028068337427603741",
+      "author": "@AmirMushich",
+      "text": "Easy text-masking workflow w AI\n\nNano Banana prompt \ud83d\udc47 https://t.co/lGz7fENYO4",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2028068337427603741/photo/1"
+      ],
+      "tags": [
+        "workflow"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 0.622,
+      "likes": 110,
+      "retweets": 6,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027798922731647122",
+      "url": "https://x.com/AmirMushich/status/2027798922731647122",
+      "author": "@AmirMushich",
+      "text": "My design skills now will work for you\n\nI prepared my best tips for you in this article \ud83d\udc47\n\nOpen it -&gt; find your favorite settings -&gt; steal them\nMake your brand look elite:\n\nhttps://t.co/vEcsUKGzmj",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2026693633794076892?s=20"
+      ],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 0.548,
+      "likes": 42,
+      "retweets": 3,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027393298164252901",
+      "url": "https://x.com/AmirMushich/status/2027393298164252901",
+      "author": "@AmirMushich",
+      "text": "Want my design skills to work on you? \n\nI prepared my best tips for you in this article \ud83d\udc47\n\nOpen it -&gt; find your favorite settings -&gt; steal them\n\nMake your brand shine: \nhttps://t.co/8d3byheiMS",
+      "extracted_links": [
+        "https://x.com/amirmushich/status/2026693633794076892?s=46"
+      ],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 0.522,
+      "likes": 18,
+      "retweets": 2,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2028115575604396083",
+      "url": "https://x.com/AmirMushich/status/2028115575604396083",
+      "author": "@AmirMushich",
+      "text": "Steal more of my design workflows: https://t.co/IQmmpLXrud",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2027798913516761522?s=20"
+      ],
+      "tags": [
+        "workflow"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 0.516,
+      "likes": 16,
+      "retweets": 0,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2028115576690749775",
+      "url": "https://x.com/AmirMushich/status/2028115576690749775",
+      "author": "@AmirMushich",
+      "text": "My design skills now will work for you\n\nI prepared my best tips for you in this article \ud83d\udc47\n\nOpen it -&gt; find your favorite settings -&gt; steal them\nMake your brand look elite:\n\nhttps://t.co/vEcsUKGzmj",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2026693633794076892?s=20"
+      ],
+      "tags": [],
+      "relevance_tier": 1,
+      "relevance_score": 0.516,
+      "likes": 16,
+      "retweets": 0,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027824898408648880",
+      "url": "https://x.com/AmirMushich/status/2027824898408648880",
+      "author": "@AmirMushich",
+      "text": "Steal my midjourney prompts here:\n\nhttps://t.co/v0qecUqFrm",
+      "extracted_links": [
+        "https://docs.google.com/document/d/1c89Hl_5WzLQkrM0VgYFqUUCY_C8EXpz5jVjyuB_rh3U/edit?usp=sharing"
+      ],
+      "tags": [
+        "midjourney"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 0.514,
+      "likes": 12,
+      "retweets": 1,
+      "synced_at": "2026-03-02"
+    },
+    {
+      "id": "2027472643629215819",
+      "url": "https://x.com/AmirMushich/status/2027472643629215819",
+      "author": "@AmirMushich",
+      "text": "3 weeks of prompting &amp; chatting with voice keyboard - crazy\n\nGenuinely enjoying the efficiency of my workflows now \ud83e\udd0c https://t.co/muwkGwtjkD",
+      "extracted_links": [
+        "https://x.com/AmirMushich/status/2027472643629215819/photo/1"
+      ],
+      "tags": [
+        "workflow"
+      ],
+      "relevance_tier": 1,
+      "relevance_score": 0.413,
+      "likes": 13,
+      "retweets": 0,
+      "synced_at": "2026-03-02"
+    }
+  ]
+}

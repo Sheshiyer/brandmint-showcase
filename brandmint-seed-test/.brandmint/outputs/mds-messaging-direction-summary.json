@@ -1,0 +1,139 @@
+{
+  "skill_id": "mds-messaging-direction-summary",
+  "brand_name": "Brandmint",
+  "product_pitch": "Brandmint is a CLI-powered brand orchestration system that generates a complete, production-ready brand identity — from strategy to visuals to publishing deliverables — from a single YAML config file. 44 AI skills, 7 waves, one command. Agency-quality output for under $5.",
+  "features_and_benefits": [
+    {
+      "feature": "44 Orchestrated AI Skills",
+      "benefit": "Every aspect of brand identity is covered — strategy, visuals, design tokens, guidelines, publishing — so nothing gets missed or done inconsistently"
+    },
+    {
+      "feature": "YAML Config-as-Code Input",
+      "benefit": "Define your brand in a format you already know. Version control it. Diff it. Iterate on it like code."
+    },
+    {
+      "feature": "7-Wave Dependency Pipeline",
+      "benefit": "Skills execute in the right order — strategy informs visuals, visuals inform assets — producing internally-consistent output without manual coordination"
+    },
+    {
+      "feature": "Machine-Readable Design Tokens",
+      "benefit": "CSS variables, Tailwind config, Typst themes export directly into your build pipeline — no manual translation from brand guidelines to code"
+    },
+    {
+      "feature": "Publishing Deliverables (Wave 7)",
+      "benefit": "Auto-generate NotebookLM podcasts, slide decks, PDF reports, video sizzle reels, and documentation wikis — content marketing assets from day one"
+    },
+    {
+      "feature": "Non-Interactive Pipeline Mode",
+      "benefit": "Run in CI/CD or agent environments without human intervention — brand generation as automated infrastructure"
+    },
+    {
+      "feature": "FAL.AI Visual Generation (Waves 3-5)",
+      "benefit": "Professional-quality visual assets (bento grids, seals, hero shots, campaign art) generated programmatically — no design skills needed"
+    }
+  ],
+  "use_cases": [
+    {
+      "scene": "Pre-Launch Sprint",
+      "context": "Technical founder has a working product but no brand. ProductHunt launch is in 2 weeks. Runs Brandmint pipeline and has complete brand package in 30 minutes.",
+      "outcome": "Ships with professional brand identity that signals 'well-funded startup' instead of 'side project'"
+    },
+    {
+      "scene": "Pitch Deck Preparation",
+      "context": "Founder applying to Y Combinator or pitching angels. Needs brand that conveys credibility and professionalism.",
+      "outcome": "Generated brand assets, slide decks, and positioning statements give the pitch deck a polished, intentional feel"
+    },
+    {
+      "scene": "Freelance Client Delivery",
+      "context": "Solo designer needs to deliver a brand package for a client but budget is $500 not $5,000.",
+      "outcome": "Uses Brandmint to generate first draft, customizes high-touch elements, delivers agency-quality package at freelance pricing"
+    },
+    {
+      "scene": "DTC Product Launch",
+      "context": "Bootstrapped e-commerce brand needs consistent identity across Shopify, Instagram, packaging, and email.",
+      "outcome": "Design tokens ensure brand consistency across every touchpoint from a single config file"
+    },
+    {
+      "scene": "Brand Iteration",
+      "context": "Year-old startup outgrew its MVP branding. Needs a refresh without starting from scratch.",
+      "outcome": "Updates YAML config with new direction, re-runs pipeline, gets refreshed brand that preserves existing equity"
+    }
+  ],
+  "target_audiences": [
+    {
+      "segment": "Technical Founders & Indie Hackers",
+      "demographics": "Age 26-38, CS background, bootstrapped or early-stage",
+      "interests": "Developer tools, CLI workflows, shipping fast, dark mode",
+      "size": "Estimated 2-4M globally"
+    },
+    {
+      "segment": "Solo Designers & Small Agencies",
+      "demographics": "Age 24-40, freelance or 1-3 person shops",
+      "interests": "Efficiency tools, client delivery, scaling output",
+      "size": "Estimated 5-10M globally"
+    },
+    {
+      "segment": "DTC Brand Builders",
+      "demographics": "Age 22-35, e-commerce focused, bootstrapped",
+      "interests": "Shopify, social media marketing, visual branding",
+      "size": "Estimated 3-5M globally"
+    }
+  ],
+  "value_propositions": {
+    "functional": [
+      "Complete brand identity in minutes instead of months",
+      "44 skills cover every brand dimension — nothing gets missed",
+      "Machine-readable outputs integrate directly into build pipelines"
+    ],
+    "emotional": [
+      "Confidence that your brand looks as good as well-funded competitors",
+      "Relief from the anxiety of 'am I doing branding wrong?'",
+      "Pride in shipping something that looks intentionally designed"
+    ],
+    "self_expressive": [
+      "I'm the kind of builder who uses infrastructure-grade tools, not consumer toys",
+      "My brand reflects my craft — precise, systematic, and deliberate",
+      "I don't throw money at problems; I use the right tools"
+    ]
+  },
+  "potential_objections": [
+    {
+      "concern": "AI branding will look generic and template-based",
+      "rebuttal": "44 specialized skills with config-driven inputs (archetype, theme, palette, materials, photography style) produce unique, internally-consistent results. Each brand config produces a distinct identity — not shuffled templates."
+    },
+    {
+      "concern": "$2-5 is too cheap to produce quality output",
+      "rebuttal": "The cost reflects AI compute economics, not output quality. The pipeline uses the same strategic frameworks (CBBE, competitor analysis, Jobs-to-be-Done) and visual generation models that agencies use — just without the $300/hour human overhead."
+    },
+    {
+      "concern": "I can't customize the outputs enough",
+      "rebuttal": "Every output is editable — design tokens are CSS/Tailwind configs, visuals come as PNGs with generation parameters for re-rolling, and the YAML config has 50+ configurable dimensions."
+    },
+    {
+      "concern": "Real branding requires human creativity",
+      "rebuttal": "The YAML config IS the human creativity — you define archetype, theme, voice, audience, positioning. The pipeline systematically executes your creative vision across 44 dimensions. It's orchestration, not replacement."
+    }
+  ],
+  "brand_pitch": "We believe every builder deserves a brand identity as good as their product. Brandmint exists because the gap between '$25 AI logos' and '$30K agency packages' shouldn't be a gap at all. We're building the Terraform of brand identity — infrastructure-grade, config-driven, and built for people who think in systems.",
+  "competitive_notes": {
+    "vs_looka": "Looka does logos; Brandmint does everything (strategy + visuals + tokens + deliverables) in one orchestrated run",
+    "vs_canva": "Canva is a design tool with a brand kit feature; Brandmint is a brand system with a generation pipeline",
+    "vs_agencies": "Agencies sell time and expertise; Brandmint encodes that expertise into 44 reusable, composable AI skills",
+    "vs_frontify": "Frontify manages existing brands; Brandmint creates them from scratch and exports to Frontify-compatible formats"
+  },
+  "usp": {
+    "claim": "The only brand identity system that orchestrates 44 specialized AI skills across 7 dependency-ordered waves to produce a complete, production-ready brand package from a single YAML config",
+    "proof_points": [
+      "No competitor offers multi-wave orchestration — they all do isolated, single-skill generation",
+      "No competitor outputs machine-readable design tokens alongside visual assets",
+      "No competitor includes publishing deliverables (podcasts, decks, video, wiki) in the brand generation pipeline",
+      "Self-referential proof: Brandmint's own brand identity was generated by Brandmint"
+    ]
+  },
+  "desired_emotional_response": {
+    "first_encounter": "Wait, this does ALL of that from a YAML file? — curiosity and disbelief",
+    "first_run": "Holy shit, this is actually good — surprised delight",
+    "after_launch": "My brand looks like a well-funded startup — quiet confidence",
+    "long_term": "This is just how I do branding now — natural integration"
+  }
+}

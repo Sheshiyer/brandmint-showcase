@@ -1,0 +1,107 @@
+{
+  "skill_id": "niche-validator",
+  "brand_name": "Brandmint",
+  "complaint_clusters": [
+    {
+      "theme": "Fragmented Toolchain / Too Many Tools",
+      "pain_points": [
+        "Brand assets scattered across Google Drive, Dropbox, desktops, and folders labeled 'Final_FINAL_v3'",
+        "DAMs exist separately from brand guidelines and creative tools, forcing constant context-switching",
+        "Need separate tools for logo (Looka), colors (Coolors), typography (Google Fonts), mockups (Placeit), guidelines (Frontify) — no single pipeline",
+        "Version control nightmare with mismatched formats across platforms",
+        "58% of entrepreneurs design their own branding but use 4-7 disconnected tools to do it"
+      ],
+      "frequency": "very_high",
+      "source_channels": ["Reddit", "Trustpilot", "Indie Hackers", "Product Hunt", "design blogs"]
+    },
+    {
+      "theme": "Generic / Template-Based Output",
+      "pain_points": [
+        "AI-generated logos feel generic and lack originality — shared icon/font libraries mean thousands of brands look alike",
+        "Looka and Brandmark use shared symbol libraries so components cannot be trademarked individually",
+        "AI outputs feel template-based after repeated use, producing samey results across customers",
+        "Vague prompts yield generic results; tools don't guide users toward specificity",
+        "33% of consumers react negatively to AI-generated branding they perceive as generic"
+      ],
+      "frequency": "high",
+      "source_channels": ["Trustpilot", "WPCrafter", "WebsitePlanet", "Clutch.co", "Reddit r/design"]
+    },
+    {
+      "theme": "Agencies Are Too Expensive and Too Slow",
+      "pain_points": [
+        "Branding packages range from $10,000 to $50,000+ for full identity systems",
+        "Traditional agency timelines run 8-16 weeks, incompatible with startup velocity",
+        "Agencies produce 10-page briefs and jargon-filled strategy decks founders can't operationalize",
+        "70% of startups have no formal brand guidelines before scaling — agencies are simply out of reach",
+        "Founders report hiring agencies and getting 'decoration without positioning' — visuals without strategic decisions"
+      ],
+      "frequency": "very_high",
+      "source_channels": ["Reddit r/startups", "Indie Hackers", "Medium", "DesignRush", "Y Combinator forums"]
+    },
+    {
+      "theme": "No Developer-Friendly Workflow / Poor API Integration",
+      "pain_points": [
+        "Canva API treats brand kit as suggestion, not enforceable rule — no true brand governance",
+        "Canva Connect API restricted to Enterprise tier and cannot be used in desktop/mobile apps or browser extensions",
+        "No CLI or config-as-code approach exists for brand identity — everything is GUI-only",
+        "Deeper programmatic control (custom toolbars, event hooks, automated layouts) is difficult or impossible",
+        "Generated brand assets lack machine-readable formats (design tokens, CSS variables, Tailwind configs)"
+      ],
+      "frequency": "high",
+      "source_channels": ["GitHub Issues", "Canva Dev forums", "Hacker News", "Reddit r/webdev", "Brandeploy blog"]
+    },
+    {
+      "theme": "Inconsistent Cross-Platform Brand Application",
+      "pain_points": [
+        "55% of entrepreneurs have delayed a launch because visuals didn't look good enough across platforms",
+        "37% cite layout/spacing issues and keeping visuals consistent across platforms as top challenges",
+        "Brand guidelines scattered across PDFs, emails, and shared drives derail consistency",
+        "Team members use outdated brand materials because current versions are unfindable",
+        "Radical or incoherent brand changes cause 40-60% drop in brand mentions in AI-driven discovery"
+      ],
+      "frequency": "high",
+      "source_channels": ["Adobe Express survey", "LogoDiffusion blog", "Frontify research", "Rising Above The Noise"]
+    },
+    {
+      "theme": "Limited Customization and Export Lock-In",
+      "pain_points": [
+        "Looka editor lacks drag-and-drop; size and positioning managed only by sliders",
+        "Brandmark customers report purchased assets are non-editable despite expectations",
+        "Looka pushes annual subscriptions; many designs unavailable for one-time purchase",
+        "Canva Brand Kit advanced features gated behind Pro/Enterprise plans",
+        "Exported assets lack source files or editable vector formats developers can integrate into build pipelines"
+      ],
+      "frequency": "medium",
+      "source_channels": ["Trustpilot", "EXPERTE.com", "WPCrafter", "BitDegree", "AI Review Guys"]
+    },
+    {
+      "theme": "DIY Branding Knowledge Gap for Technical Founders",
+      "pain_points": [
+        "64% of creators learned design through trial and error — no structured path from config to brand",
+        "Only 16% have formal design training yet 58% do all their own branding",
+        "Picking fonts (30%), choosing color palettes (25%), and maintaining consistency (27%) are top cited difficulties",
+        "Time spent on brand creation is the number-one complaint — cited by 50% of entrepreneurs",
+        "Technical founders understand YAML/JSON configs but have no tool that speaks their language for branding"
+      ],
+      "frequency": "very_high",
+      "source_channels": ["Adobe Express DIY Design Report", "Dev.to", "Reddit r/SideProject", "Indie Hackers"]
+    }
+  ],
+  "viability_score": {
+    "market_size": 8,
+    "pain_intensity": 9,
+    "willingness_to_pay": 7,
+    "competition_gap": 9,
+    "overall": 8
+  },
+  "verdict": "go",
+  "verdict_rationale": "The niche sits at a high-conviction intersection of three validated pain clusters: (1) branding agencies are priced at $10K-$50K+ and take 8-16 weeks, putting them out of reach for the primary buyer — technical founders and indie developers; (2) existing AI tools (Looka, Brandmark, Canva) produce isolated, generic outputs with no orchestration, no developer workflow integration, and no config-as-code paradigm; (3) 58% of entrepreneurs DIY their branding yet 55% delay launches because the result is inconsistent. Brandmint's YAML-in, complete-brand-out model at $2-3 per run directly addresses all three clusters. The AI branding market is growing at 11.6% CAGR toward $7.9B by 2034 (from $2.64B in 2024), providing strong tailwinds. The competition gap score of 9 reflects that no existing tool offers an orchestrated, multi-wave pipeline producing a full brand identity package (strategy + visuals + guidelines + deliverables) from a single configuration file. The willingness-to-pay score of 7 accounts for the fact that the target audience (indie devs, technical founders) is value-conscious but demonstrably willing to pay for tools that save significant time — and the $2-3 price point removes virtually all purchase friction.",
+  "top_opportunities": [
+    "Config-as-code branding: No competitor offers a CLI/YAML-driven brand generation pipeline — this is a greenfield positioning opportunity among developer-tool-native buyers",
+    "100x cost reduction narrative: Agency parity output at $2-3 vs $10K-$50K creates a compelling, quantifiable value proposition that sells itself in developer communities",
+    "Full-stack brand orchestration: While competitors produce isolated assets (logo OR colors OR guidelines), Brandmint's 44-skill, 7-wave pipeline delivers a complete, internally-consistent brand package — eliminating the fragmented toolchain complaint entirely",
+    "Instant brand governance artifacts: Generating machine-readable design tokens (CSS variables, Tailwind config, Typst themes) alongside visual assets closes the developer workflow gap that Canva and Looka ignore completely",
+    "Speed-to-market for DTC launches: Compressing 8-16 weeks of agency work into a single pipeline run directly addresses the 55% of founders who delay launches over branding quality concerns",
+    "Publishing deliverables as differentiator: Auto-generating NotebookLM podcasts, slide decks, PDF reports, video sizzle reels, and documentation wikis from brand outputs is entirely unmatched — no competitor even attempts this scope"
+  ]
+}

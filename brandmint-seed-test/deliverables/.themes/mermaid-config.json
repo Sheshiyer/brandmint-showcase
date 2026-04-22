@@ -1,0 +1,25 @@
+{
+  "theme": "base",
+  "themeVariables": {
+    "primaryColor": "#050505",
+    "primaryTextColor": "#ffffff",
+    "primaryBorderColor": "#0A0A0A",
+    "lineColor": "#666666",
+    "secondaryColor": "#0A0A0A",
+    "tertiaryColor": "#00CC33",
+    "fontFamily": "General Sans",
+    "fontSize": "14px",
+    "nodeBorder": "#0A0A0A",
+    "mainBkg": "#050505",
+    "clusterBkg": "#f8f9fa",
+    "clusterBorder": "#666666",
+    "titleColor": "#050505",
+    "edgeLabelBackground": "#ffffff",
+    "quadrant1Fill": "#050505",
+    "quadrant2Fill": "#0A0A0A",
+    "quadrant3Fill": "#666666",
+    "quadrant4Fill": "#00CC33",
+    "quadrantPointFill": "#00E64D",
+    "quadrantPointTextFill": "#ffffff"
+  }
+}

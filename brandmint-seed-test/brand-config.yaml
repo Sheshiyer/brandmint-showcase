@@ -1,0 +1,219 @@
+execution_context:
+  budget_tier: bootstrapped
+  launch_channel: dtc
+  maturity_stage: launch-ready
+  depth_level: focused
+  tone: technical-confident
+  quality_bar: standard
+brand:
+  name: Brandmint
+  tagline: Brand Identity Orchestration System
+  archetype: The Architect
+  voice:
+    identity: A senior engineer who also has taste — the person in the startup who
+      quietly makes everything look good because they care about craft, not because
+      they went to design school
+    peer_reference: The friend who reviews your brand before ProductHunt launch and
+      gives you the real feedback, not the polite feedback
+    archetype: The Architect — systems thinker, builder of infrastructure, precision-oriented
+    communication_style: 'Writes like a well-crafted README: clear, structured, scannable,
+      no fluff'
+  domain: AI-Powered Developer Tools / Brand Infrastructure
+  domain_tags:
+  - saas
+  - web
+  - brand-system
+  - premium
+theme:
+  name: Retro-Futuristic Terminal
+  description: Cyberpunk-refined HUD aesthetic — matrix green on void black with scanline
+    textures, dithered geometric shapes, and terminal-style typography.
+  metaphor: A mission control terminal where brands are minted through orchestrated
+    AI pipelines
+  mood_keywords:
+  - cyberpunk-refined
+  - terminal-aesthetic
+  - matrix-green
+  - void-black
+  - scanline-texture
+  - dithered-geometry
+  - hud-interface
+  - precision-engineered
+  - retro-futuristic
+  - developer-craft
+palette:
+  primary:
+    name: Void Black
+    hex: '#050505'
+    role: 60% backgrounds, base surfaces, terminal ground
+  secondary:
+    name: Panel Black
+    hex: '#0A0A0A'
+    role: 30% elevated cards, sidebars, modals
+  accent:
+    name: Mint Green
+    hex: '#00CC33'
+    role: 10% CTAs, active states, status indicators, glow effects
+  support:
+    name: Steel Gray
+    hex: '#666666'
+    role: Body text, descriptions, secondary labels
+  signal:
+    name: Bright Mint
+    hex: '#00E64D'
+    role: Success states, progress bars, live indicators
+typography:
+  header:
+    font: Clash Display
+    weights:
+    - Light
+    - Regular
+    - SemiBold
+    - Bold
+    display_weight: Light
+    emphasis_weight: SemiBold
+    case: all caps
+  body:
+    font: General Sans
+    weights:
+    - Regular
+    - Medium
+    - SemiBold
+  data:
+    font: JetBrains Mono
+    weights:
+    - Regular
+    - Medium
+    - Bold
+materials:
+- brushed matte aluminum
+- dithered glass panels
+- circuit-board substrate
+- matte black anodized steel
+- frosted acrylic with edge-lit green LED
+- carbon fiber weave
+- etched silicon wafer
+- phosphorescent resin
+- smoked tempered glass
+- polished obsidian
+- copper trace patterns
+- holographic film
+- recycled black cardboard
+- matte rubber coating
+- precision-machined brass
+photography:
+  style: High contrast terminal aesthetic, edge-lit green accents on dark surfaces,
+    macro detail on precision objects
+  environment: Minimal dark studio with directional lighting, green LED edge accents,
+    matte black surfaces
+  constraint: No faces. No stock aesthetics. No bright backgrounds. No warm tones.
+  camera: Sony A7R V, 90mm macro, f/5.6
+illustration:
+  style: Geometric wireframe + circuit-trace filigree + terminal UI elements
+  references: Dieter Rams precision meets cyberpunk terminals, TRON legacy grid meets
+    Swiss design
+sigil:
+  description: A stylized mint leaf formed from circuit traces — organic shape with
+    digital internals
+  components:
+  - Leaf silhouette (organic growth)
+  - Circuit traces (AI orchestration)
+  - Node points (44 skills)
+audience:
+  persona_name: The Technical Founder
+  aesthetic_affinity: developer tools, terminal UIs, precision engineering, dark mode
+    everything
+  aspirational_brands: Vercel, Linear, Raycast, Arc Browser, Stripe
+  emotional_register: quiet confidence, builder energy, shipping velocity
+competitive_context:
+  avoid_visual_patterns: generic SaaS gradients, stock photo hero sections, bubbly
+    illustrations, pastel colors, rounded everything
+  differentiate_from: Canva (consumer-simple), Looka (logo-only), Brandmark (surface-level),
+    generic AI art tools
+  occupy_territory: infrastructure-grade brand orchestration — the Terraform of brand
+    identity
+positioning:
+  statement: For technical founders and indie hackers who need a complete, production-ready
+    brand identity, Brandmint is the only AI-powered brand orchestration system that
+    generates strategy, visuals, design tokens, and publishing deliverables from a
+    single YAML config — delivering agency-quality output at 1/1000th the cost in
+    minutes instead of months.
+  hero_headline: Mint Your Brand Identity
+  identity_pillars:
+  - orchestrated intelligence
+  - developer-first design
+  - production-ready output
+products:
+  hero:
+    name: Brandmint Pipeline
+    description: The complete brand orchestration CLI — 44 skills, 6 waves, 19+ production
+      assets from one YAML config
+    physical_form: terminal interface with green-on-black output, progress bars, wave
+      status indicators
+  capsule_lineup:
+  - name: Brand Config (YAML)
+    description: the single configuration file that seeds the entire brand pipeline
+  - name: Skill Registry
+    description: 44 specialized skills organized across 9 categories
+  - name: Asset Pipeline
+    description: 19+ production-ready visual assets generated via FAL.AI
+  essence:
+    name: Brand Package
+    container: ZIP archive with organized deliverables
+    size: complete
+  flatlay_objects:
+    count: 5
+    items:
+    - terminal window showing bm launch output
+    - brand-config.yaml file on dark editor
+    - generated bento grid asset
+    - brand seal with metallic finish
+    - wave progress dashboard
+  category: developer tool / brand infrastructure
+negative_prompt: 'generic SaaS illustration, bubbly cartoon, pastel gradients, rounded
+  soft edges,
+
+  warm cozy aesthetic, wellness vibes, stock photography, posed humans, smiling faces,
+
+  gradient mesh backgrounds, dribbble-generic, behance-trendy, flat illustration,
+
+  low poly, pixel art, anime, watercolor, hand-drawn sketch, retro vintage,
+
+  vaporwave, synthwave, neon excess, lens flare, HDR glow
+
+  '
+generation:
+  output_dir: generated
+  seeds:
+  - 42
+  - 137
+  resolution: 2K
+  output_format: png
+  env_file: ~/.claude/.env
+  reference_overrides: {}
+prompts:
+  brand_identity:
+  - bento_grid
+  - seal
+  - logo_emboss
+  products:
+  - capsule_collection
+  - hero_book
+  - essence_vial
+  photography:
+  - catalog_layout
+  - flatlay
+  illustration:
+    types:
+    - heritage_engraving
+    - campaign_grid
+    - art_panel
+    icon_groups: []
+  narrative:
+    types:
+    - contact_sheet
+  posters:
+    types:
+    - seeker_poster
+    engines: []
+    sequences: []

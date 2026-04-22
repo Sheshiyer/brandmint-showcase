@@ -1,0 +1,154 @@
+{
+  "skill_id": "visual-identity-core",
+  "brand_name": "Brandmint",
+  "visual_strategy": {
+    "mood": "Cyberpunk-Refined Terminal Aesthetic",
+    "description": "High contrast dark interfaces with precision-engineered green accents. The visual language of mission control: data-dense, functional, and beautiful in its utility. Not flashy — deliberately restrained.",
+    "mood_keywords": ["cyberpunk-refined", "terminal-aesthetic", "matrix-green", "void-black", "scanline-texture", "dithered-geometry", "hud-interface", "precision-engineered", "retro-futuristic", "developer-craft"],
+    "design_philosophy": "Function dictates form. Every visual element serves a purpose. Ornamentation emerges from structure, not decoration."
+  },
+  "color_palette": {
+    "primary": {
+      "name": "Void Black",
+      "hex": "#050505",
+      "rgb": "rgb(5, 5, 5)",
+      "usage": "60% — backgrounds, base surfaces, terminal ground",
+      "psychology": "Absence, depth, infinite canvas. Creates the void from which green elements emerge with maximum contrast."
+    },
+    "secondary": {
+      "name": "Panel Black",
+      "hex": "#0A0A0A",
+      "rgb": "rgb(10, 10, 10)",
+      "usage": "30% — elevated cards, sidebars, modals, hover states",
+      "psychology": "Subtle elevation. Creates depth hierarchy without breaking the dark aesthetic. The difference between background and foreground."
+    },
+    "accent": {
+      "name": "Mint Green",
+      "hex": "#00CC33",
+      "rgb": "rgb(0, 204, 51)",
+      "usage": "10% — CTAs, active states, status indicators, glow effects, text highlights",
+      "psychology": "Growth, mint (the brand metaphor), terminal phosphor green. Signals life, activity, and the 'minting' process. Maximum visibility against void black."
+    },
+    "support": {
+      "name": "Steel Gray",
+      "hex": "#666666",
+      "rgb": "rgb(102, 102, 102)",
+      "usage": "Body text, descriptions, secondary labels, borders",
+      "psychology": "Precision engineering, industrial craft. Readable without competing with accent green."
+    },
+    "signal": {
+      "name": "Bright Mint",
+      "hex": "#00E64D",
+      "rgb": "rgb(0, 230, 77)",
+      "usage": "Success states, progress bars, live indicators, hover glow",
+      "psychology": "Heightened accent for interactive feedback. The 'active' state of Mint Green."
+    },
+    "rules": [
+      "Never use warm colors (red, orange, yellow) except for destructive action warnings",
+      "Green-on-black is the signature combination — preserve this ratio",
+      "Gray text on black backgrounds must maintain WCAG AA contrast (4.5:1 minimum)",
+      "Accent green used sparingly — overuse dilutes its signal value"
+    ]
+  },
+  "typography": {
+    "header": {
+      "font": "Clash Display",
+      "weights": ["Light", "Regular", "SemiBold", "Bold"],
+      "display_weight": "Light",
+      "emphasis_weight": "SemiBold",
+      "case": "ALL CAPS",
+      "usage": "Hero headlines, section headers, navigation labels",
+      "rationale": "Geometric sans-serif with sharp terminals. Light weight in all-caps creates the terminal/HUD aesthetic. SemiBold for emphasis without heaviness."
+    },
+    "body": {
+      "font": "General Sans",
+      "weights": ["Regular", "Medium", "SemiBold"],
+      "usage": "Body copy, descriptions, UI labels, form inputs",
+      "rationale": "Clean geometric sans with excellent readability at small sizes. Neutral enough to not compete with Clash Display headers."
+    },
+    "data": {
+      "font": "JetBrains Mono",
+      "weights": ["Regular", "Medium", "Bold"],
+      "usage": "Code blocks, terminal output, data tables, metrics, YAML examples",
+      "rationale": "Developer-native monospace font. Signals 'this is code/data' instantly. Ligatures disabled for brand materials."
+    },
+    "scale": {
+      "xs": "12px / 0.75rem",
+      "sm": "14px / 0.875rem",
+      "base": "16px / 1rem",
+      "lg": "20px / 1.25rem",
+      "xl": "24px / 1.5rem",
+      "2xl": "32px / 2rem",
+      "3xl": "48px / 3rem",
+      "hero": "72px / 4.5rem"
+    }
+  },
+  "logo_guidelines": {
+    "primary_mark": "Stylized mint leaf formed from circuit traces — organic leaf silhouette with digital circuit internals and node points representing the 44 skills",
+    "variations": [
+      "Full lockup: Sigil + 'BRANDMINT' wordmark (Clash Display Light, all caps)",
+      "Sigil only: Circuit-leaf mark for favicons, app icons, social avatars",
+      "Wordmark only: 'BRANDMINT' in Clash Display Light for tight spaces"
+    ],
+    "clear_space": "Minimum clear space = height of the 'B' in the wordmark on all sides",
+    "minimum_size": "Sigil: 24px minimum. Full lockup: 120px minimum width.",
+    "color_usage": {
+      "primary": "Mint Green (#00CC33) sigil on Void Black (#050505) background",
+      "reversed": "Void Black sigil on white/light background (use sparingly)",
+      "monochrome": "White sigil on dark backgrounds when green is not available"
+    },
+    "dont": [
+      "Never rotate the sigil",
+      "Never apply gradients to the sigil",
+      "Never place on busy or patterned backgrounds without a dark container",
+      "Never stretch or distort proportions",
+      "Never use warm-colored versions of the sigil"
+    ]
+  },
+  "imagery": {
+    "photography_style": "High contrast terminal aesthetic, edge-lit green accents on dark surfaces, macro detail on precision objects",
+    "environment": "Minimal dark studio with directional lighting, green LED edge accents, matte black surfaces",
+    "constraints": [
+      "No faces",
+      "No stock aesthetics",
+      "No bright backgrounds",
+      "No warm tones"
+    ],
+    "camera_reference": "Sony A7R V, 90mm macro, f/5.6 — shallow depth of field on precision objects",
+    "subjects": [
+      "Matte black surfaces with green edge-lighting",
+      "Terminal windows showing pipeline output",
+      "Macro shots of circuit boards, precision-machined parts",
+      "Dark studio setups with single green accent light"
+    ]
+  },
+  "illustration": {
+    "style": "Geometric wireframe + circuit-trace filigree + terminal UI elements",
+    "references": "Dieter Rams precision meets cyberpunk terminals, TRON Legacy grid meets Swiss design",
+    "elements": [
+      "Circuit trace patterns as decorative borders",
+      "Wireframe geometric shapes (hexagons, node graphs)",
+      "Terminal UI elements (progress bars, status indicators, command prompts)",
+      "Scanline overlays for texture",
+      "Dithered gradients for depth"
+    ]
+  },
+  "graphic_elements": {
+    "shapes": ["Hexagons (node networks)", "Rectangles with sharp corners (terminal windows)", "Circuit trace lines (connectors)"],
+    "textures": ["Horizontal scanlines (CRT monitor effect)", "Dithered gradients (retro-digital)", "Circuit board trace patterns"],
+    "patterns": ["Grid overlay (terminal background)", "Node-and-edge graphs (pipeline visualization)", "Dot matrix (data texture)"],
+    "borders": "1px solid Steel Gray (#666666) or Mint Green (#00CC33) for active elements. No rounded corners — sharp edges only."
+  },
+  "materials": [
+    "Brushed matte aluminum",
+    "Dithered glass panels",
+    "Circuit-board substrate",
+    "Matte black anodized steel",
+    "Frosted acrylic with edge-lit green LED",
+    "Carbon fiber weave",
+    "Etched silicon wafer",
+    "Smoked tempered glass",
+    "Polished obsidian",
+    "Precision-machined brass"
+  ]
+}

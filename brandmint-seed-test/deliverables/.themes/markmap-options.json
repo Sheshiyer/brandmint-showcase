@@ -1,0 +1,14 @@
+{
+  "colorFreezeLevel": 2,
+  "color": [
+    "#050505",
+    "#0A0A0A",
+    "#00CC33",
+    "#666666",
+    "#00E64D"
+  ],
+  "maxWidth": 300,
+  "initialExpandLevel": 3,
+  "zoom": true,
+  "pan": true
+}
